@@ -1,0 +1,16 @@
+{
+  "name": "atelier-design-manual",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Atelier — a design field manual and operating contract for AI agents and the people who direct them.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "preview": "node scripts/build.mjs && node scripts/serve.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

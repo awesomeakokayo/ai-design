@@ -1,0 +1,15 @@
+# dependencies (the repo intentionally has none for the build)
+node_modules/
+
+# local OS/editor noise
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+
+# scratch / QA artefacts
+research/
+.qa/
+playwright-report/
+test-results/

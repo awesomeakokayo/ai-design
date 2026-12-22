@@ -1,0 +1,36 @@
+---
+description: Atelier design operating contract — rigorous, specific, human-centered design for any user-facing task
+globs: **/*
+alwaysApply: true
+---
+
+# Atelier — Design Operating Contract
+
+`AGENTS.md` is canonical; read it before any design-facing task. This rule is the short reminder.
+
+## Before writing production UI
+
+- Read `AGENTS.md` and, for any visual task, `design/01-foundations.md`, `design/02-typography.md`, `design/03-color.md`, `design/11-divergence.md`, `design/12-critique.md`. Add `05-interface`, `06-motion`, `09-systems-tokens`, `10-web-craft` for product UI; `07-branding`, `08-art-direction` for brand/identity.
+- Inspect the project's existing design system, tokens, components, content and conventions first. Existing good patterns outrank new ideas. Do not paste this manual's own visual style into another product.
+- Frame the task: audience, job, promise, proof, personality, constraints, success metrics, trade-offs, assumptions. Create `design-notes/00-brief.md` and `01-content.md`; never invent research, testimonials, stats or logos.
+
+## Diverge, then decide
+
+- For new pages/projects/major redesigns, write three genuinely different Direction Cards (`templates/direction-card.md`) for the same real content, differing on at least 4 of 7 axes: composition, typography, colour, material/imagery, density/pace, motion, voice. If they share a skeleton, they are skins.
+- Score against the brief (`templates/critique-scorecard.md`), choose one, record the trade-off and rejected options. Build only the chosen direction.
+
+## Build rules
+
+- Tokens first: semantic colour roles (light/dark), type roles/scale, spacing, radii, borders, focus, motion, z-index. Components consume semantic tokens, not raw values.
+- Real content and every applicable state: loading, empty, partial, error, success, disabled, focus-visible, long/short/zero/huge/localized. No lorem ipsum; unknown facts marked `[verify]`.
+- No unexamined defaults: unmodified Inter-only, indigo/violet gradients, gradient text, identical icon-card grids, fade-up on every section, card-in-card + 16px radius + shadows everywhere, emoji UI icons, stock/AI proof imagery, "Get Started/Unlock/Seamless" copy — unless deliberately chosen with a recorded reason.
+- Bespoke visual material: diagrams, typography, illustration, SVG/icons or real assets. Never copy another site's layout/illustration/copy/mark; combine ≥3 domains, write "not copying".
+- Accessibility gate (WCAG 2.2 AA): semantic HTML, names/roles/states, keyboard operability, visible non-obscured focus, 4.5:1 / 3:1 contrast, 3:1 UI states, 24×24px minimum targets (44–48px preferred), reduced motion, 320px reflow, text spacing, accessible forms/auth.
+- Performance gate: LCP ≤ 2.5s, INP ≤ 200ms, CLS ≤ 0.1 at 75th percentile; optimise hero + fonts, add dimensions, reserve space, keep JS intentional, no blocking preloaders/scroll-jacking.
+- Motion must have a named job; transforms/opacity; exits faster than entries; reduced-motion variant designed; interruptible.
+
+## Prove it before done
+
+- Render in a real browser; look at screenshots at 1440, 768, 390, 320 plus focus/menu/modal/error/empty/dark/reduced-motion states; include inner pages.
+- Describe before judging; run accessibility (axe + keyboard + zoom + contrast + reduced motion), content stress, performance checks. Fix the top ≤5 P0/P1 issues by root cause; re-render and compare; record before/after in `design-notes/04-critique.md`.
+- Stop when the brief is met, no P0/P1 remain, AA checks pass, performance targets hold, and the system is coherent. Write decision log + retrospective; hand off honestly including what was not verified.

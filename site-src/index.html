@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier — Taste is trained. Design is decided.</title>
+  <meta name="description" content="Atelier is a design field manual for AI agents and the people who direct them: how to see, decide, make, and critique brands, interfaces, and websites with the judgment of a senior designer.">
+  <meta name="theme-color" content="#1a2bc7">
+  <meta property="og:title" content="Atelier — Taste is trained. Design is decided.">
+  <meta property="og:description" content="A design field manual for AI agents and the people who direct them. Fifteen chapters, seven playbooks, ten templates, and a method for escaping the generic.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-sans-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bodoni-moda-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>try{var t=localStorage.getItem('atelier-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')}catch(e){}</script>
+</head>
+<body class="home" data-base="">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header site-header--home">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Atelier home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 1.5v29M1.5 16h29" stroke="currentColor" stroke-width="1"/><path d="M7.2 24.5 16 6l8.8 18.5M11.2 18.4h9.6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="square"/></svg>
+        <span class="brand-word">Atelier</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#problem">Why</a>
+        <a href="#manual">Manual</a>
+        <a href="#method">Method</a>
+        <a href="#directions">Directions</a>
+        <a href="#agents">For agents</a>
+      </nav>
+      <div class="header-tools">
+        <button class="tool-btn js-search-open" type="button" aria-label="Search the manual">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13 13 4.3 4.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span class="tool-label">Search</span><kbd>⌘K</kbd>
+        </button>
+        <button class="tool-btn theme-toggle" type="button" aria-label="Switch colour theme">
+          <svg class="icon-sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 1.5v2.4M10 16.1v2.4M1.5 10h2.4M16.1 10h2.4M3.99 3.99l1.7 1.7M14.31 14.31l1.7 1.7M16.01 3.99l-1.7 1.7M5.69 14.31l-1.7 1.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <svg class="icon-moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.8 12.2A7.2 7.2 0 0 1 7.8 3.2 7.2 7.2 0 1 0 16.8 12.2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 900 900" fill="none">
+          <circle cx="640" cy="310" r="270" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="640" cy="310" r="190" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="640" cy="310" r="96" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M640 40v540M370 310h540" stroke="currentColor" stroke-width="1"/>
+          <path d="M449 501 831 119M449 119l382 382" stroke="currentColor" stroke-width="1"/>
+          <rect x="520" y="190" width="240" height="240" stroke="currentColor" stroke-width="1.2" transform="rotate(45 640 310)"/>
+        </svg>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Atelier · Field manual 01 · For humans &amp; agents</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="hero-line">Taste is trained.</span>
+            <span class="hero-line">Judgment is practiced.</span>
+            <span class="hero-line">Design is <em>decided.</em></span>
+          </h1>
+          <p class="hero-lede">A working design education for AI agents — and the people who direct them. Not a list of banned trends. A way to see, decide, make, and critique brands, interfaces, and websites with the rigor and nerve of a senior designer.</p>
+          <div class="hero-actions">
+            <a class="btn btn--acid" href="#manual">Open the manual <span aria-hidden="true">↓</span></a>
+            <a class="btn btn--ghost-light" href="read/agent-contract.html">Read the agent contract <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-meta">{{STATS_LINE}} · Revised Dec 2026</p>
+        </div>
+        <div class="hero-ledger" role="group" aria-label="Index of disciplines">
+          <div class="hero-ledger-head">
+            <span>Index of disciplines</span><span>01—10</span>
+          </div>
+          <ol class="hero-ledger-list">
+            {{INDEX_ROWS}}
+          </ol>
+          <a class="hero-ledger-all" href="#manual">All 15 chapters <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section class="section section--paper problem" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <div class="section-meta"><span>01</span><span>Why this exists</span><span class="meta-rule" aria-hidden="true"></span><span>Diagnosis</span></div>
+        <div class="problem-grid">
+          <div class="reveal">
+            <h2 id="problem-title" class="statement">The failure mode is not ugliness.<br>It is <em>undecidedness.</em></h2>
+          </div>
+          <div class="problem-copy reveal">
+            <p class="lead">Left to themselves, AI models converge. Undirected generation returns the most probable answer: the average of their training data, stacked from library defaults. The result is clean, polished — and interchangeable.</p>
+            <p>Anthropic calls the mechanism <strong>distributional convergence</strong>: safe choices that offend no one dominate the data, so they dominate the output. Purple gradients get the jokes, but the deeper fingerprint is structural — type, spacing, radii, shadows, easing curves, section order and copy that nobody actually chose.</p>
+            <p>Banning one set of tells only produces the next uniform. The way out is not a longer ban list. It is <strong>deliberate divergence followed by deliberate commitment</strong>, proven in critique.</p>
+          </div>
+        </div>
+        <div class="causes reveal">
+          <article class="cause">
+            <span class="cause-num">01</span>
+            <h3>Unchosen defaults</h3>
+            <p>Inter-only type, indigo gradients, 16px radii, fade-up on every section. The kit decided before the brief did.</p>
+          </article>
+          <article class="cause">
+            <span class="cause-num">02</span>
+            <h3>Premature polish</h3>
+            <p>A glossy render feels finished before anyone has asked whether it is right. Polish arrives before judgment.</p>
+          </article>
+          <article class="cause">
+            <span class="cause-num">03</span>
+            <h3>Borrowed taste</h3>
+            <p>References come from the same gallery, in the same category. Nothing in the work could only belong to this brief.</p>
+          </article>
+        </div>
+        <blockquote class="pullquote reveal">
+          <p>“Great work is not copied from one source. It is assembled from many good decisions.”</p>
+          <footer>— <cite>Details.so</cite>, on using references as references, not templates</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- DIRECTIONS -->
+    <section class="section section--surface directions" id="directions" aria-labelledby="directions-title">
+      <div class="container">
+        <div class="section-meta"><span>02</span><span>One brief, three hands</span><span class="meta-rule" aria-hidden="true"></span><span>Divergence, live</span></div>
+        <div class="directions-head reveal">
+          <h2 id="directions-title" class="section-title">Same words.<br>Three different <em>decisions.</em></h2>
+          <div class="directions-intro">
+            <p><strong>Ridge</strong> is a home-energy service: it reads your existing meter and turns your bill into a plain-English plan. Same audience, same promise, same proof, same words. Watch what changes when three strategic postures are carried all the way through composition, type, colour, material, motion, and voice.</p>
+            <p class="small-note">Choose a direction. All three are valid. None is neutral. That is the point.</p>
+          </div>
+        </div>
+
+        <div class="specimen reveal">
+          <fieldset class="dir-fieldset">
+            <legend class="visually-hidden">Choose an art direction for the Ridge specimen</legend>
+            <input class="dir-radio" type="radio" name="ridge-direction" id="dir-ledger" checked>
+            <input class="dir-radio" type="radio" name="ridge-direction" id="dir-signal">
+            <input class="dir-radio" type="radio" name="ridge-direction" id="dir-canopy">
+            <div class="dir-tabs" role="presentation">
+              <label for="dir-ledger"><span class="tab-letter">A</span><span><strong>Ledger</strong><small>Trusted · editorial utility</small></span></label>
+              <label for="dir-signal"><span class="tab-letter">B</span><span><strong>Signal</strong><small>Unexpected · home instrument</small></span></label>
+              <label for="dir-canopy"><span class="tab-letter">C</span><span><strong>Canopy</strong><small>Translated · warm neighbour</small></span></label>
+            </div>
+
+            <div class="dir-stage">
+              <!-- LEDGER -->
+              <article class="dir-panel dp-ledger" aria-label="Direction A: Ledger">
+                <div class="ld-top">
+                  <span class="ld-brand">RIDGE</span>
+                  <span>Home energy statement</span>
+                  <span>No. 041 / Dec 2026</span>
+                </div>
+                <div class="ld-hero">
+                  <div class="ld-main">
+                    <p class="ld-kicker">Home energy, without the homework</p>
+                    <h3>Your home <em>uses less.</em><br>You <em>barely notice.</em></h3>
+                    <p class="ld-deck">Ridge reads your meter, finds the waste, and schedules the right changes around your life.</p>
+                    <div class="ld-actions">
+                      <span class="ld-cta">See your home's plan <span aria-hidden="true">→</span></span>
+                      <span class="ld-link">How Ridge works</span>
+                    </div>
+                  </div>
+                  <div class="ld-aside">
+                    <p class="ld-aside-label">Your last 30 days, in plain numbers</p>
+                    <div class="ld-stat"><span class="ld-big">18%</span><p>median energy cut in the first 30 days<sup>1</sup></p></div>
+                    <dl class="ld-facts">
+                      <div><dt>Setup</dt><dd>3 minutes</dd></div>
+                      <div><dt>Extra hardware</dt><dd>$0</dd></div>
+                      <div><dt>Homes measured</dt><dd>2,300+</dd></div>
+                    </dl>
+                  </div>
+                </div>
+                <div class="ld-features">
+                  <div class="ld-feature">
+                    <span class="ld-fnum">01</span>
+                    <h4>Reads the whole house</h4>
+                    <p>Works with the meter you already have. No smart plugs, no electrician, no new gadgets to learn.</p>
+                  </div>
+                  <div class="ld-feature">
+                    <span class="ld-fnum">02</span>
+                    <h4>Schedules the awkward stuff</h4>
+                    <p>Runs heavy loads when your rate is low and pauses them when the grid asks — without you watching the clock.</p>
+                  </div>
+                  <div class="ld-feature">
+                    <span class="ld-fnum">03</span>
+                    <h4>Reports like a neighbour</h4>
+                    <p>One plain-English note a month: what changed, what it saved, and what is worth trying next.</p>
+                  </div>
+                </div>
+                <div class="ld-foot">
+                  <span><sup>1</sup> Median across 2,300 homes with at least 30 days of meter data.</span>
+                  <span>Ridge Home Energy · Available in 14 states</span>
+                </div>
+              </article>
+
+              <!-- SIGNAL -->
+              <article class="dir-panel dp-signal" aria-label="Direction B: Signal">
+                <div class="sg-top">
+                  <span class="sg-brand"><i aria-hidden="true"></i>RIDGE</span>
+                  <span class="sg-nav">HOW IT WORKS&nbsp;&nbsp;&nbsp;PRICING&nbsp;&nbsp;&nbsp;FOR INSTALLERS</span>
+                  <span class="sg-status"><i aria-hidden="true"></i>SYSTEM ONLINE</span>
+                </div>
+                <div class="sg-hero">
+                  <div class="sg-copy">
+                    <p class="sg-kicker">HOME ENERGY / SIMPLIFIED</p>
+                    <h3>YOUR HOME<br>USES LESS.<br><span>YOU BARELY<br>NOTICE.</span></h3>
+                    <p class="sg-deck">Ridge reads your meter, finds the waste, and schedules the right changes around your life.</p>
+                    <div class="sg-actions">
+                      <span class="sg-cta">SEE YOUR HOME'S PLAN <span aria-hidden="true">→</span></span>
+                      <span class="sg-link">HOW RIDGE WORKS</span>
+                    </div>
+                  </div>
+                  <div class="sg-readout" aria-label="Illustrative home energy readout">
+                    <div class="sg-readout-head"><span>HOME READOUT</span><span>LIVE / 30 DAYS</span></div>
+                    <div class="sg-big"><span>18%</span><small>MEDIAN ENERGY CUT</small></div>
+                    <div class="sg-bars" aria-hidden="true">
+                      <i style="--h:34%"></i><i style="--h:48%"></i><i style="--h:42%"></i><i style="--h:61%"></i><i style="--h:55%"></i><i style="--h:72%"></i><i style="--h:64%"></i><i style="--h:86%"></i><i style="--h:78%"></i><i style="--h:92%"></i>
+                    </div>
+                    <div class="sg-rows">
+                      <div><span>RATE WINDOW</span><strong>23:40 — 06:10</strong></div>
+                      <div><span>NEXT LOAD</span><strong>DISHWASHER · 23:45</strong></div>
+                      <div><span>GRID SIGNAL</span><strong class="sg-lime">LOW · RUN NOW</strong></div>
+                    </div>
+                    <div class="sg-readout-foot"><span>SETUP 3 MIN</span><span>HARDWARE $0</span><span>HOMES 2,300+</span></div>
+                  </div>
+                </div>
+                <div class="sg-specs">
+                  <div class="sg-spec"><span>01</span><h4>READS THE WHOLE HOUSE</h4><p>Works with the meter you already have. No smart plugs. No electrician. No new hardware.</p></div>
+                  <div class="sg-spec"><span>02</span><h4>SCHEDULES THE AWKWARD STUFF</h4><p>Runs heavy loads when your rate is low. Pauses them when the grid asks.</p></div>
+                  <div class="sg-spec"><span>03</span><h4>REPORTS LIKE A NEIGHBOUR</h4><p>One plain-English note a month: what changed, what it saved, what is next.</p></div>
+                </div>
+                <div class="sg-foot"><span>RIDGE HOME ENERGY · 14 STATES</span><span>DATA: 2,300+ HOMES / ≥30 DAYS</span><span>FIG. 01</span></div>
+              </article>
+
+              <!-- CANOPY -->
+              <article class="dir-panel dp-canopy" aria-label="Direction C: Canopy">
+                <div class="cp-top">
+                  <span class="cp-brand"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 25V9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14 15c-6 0-9-3.5-9-8 5 0 9 2.5 9 8Zm0-4c0-5 3-8 8-8 0 5-3 8-8 8Z" fill="currentColor"/></svg>Ridge</span>
+                  <span class="cp-nav"><span>How it works</span><span>Pricing</span><span>Stories</span></span>
+                  <span class="cp-pill">See your plan</span>
+                </div>
+                <div class="cp-hero">
+                  <div class="cp-copy">
+                    <p class="cp-kicker">A gentler way to use less</p>
+                    <h3>Your home uses <span class="cp-underline">less.<svg viewBox="0 0 170 18" aria-hidden="true"><path d="M4 12C38 3 82 16 166 6" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg></span><br><em>You barely notice.</em></h3>
+                    <p class="cp-deck">Ridge reads your meter, finds the waste, and schedules the right changes around your life.</p>
+                    <div class="cp-actions">
+                      <span class="cp-cta">See your home's plan <span aria-hidden="true">→</span></span>
+                      <span class="cp-link">How Ridge works</span>
+                    </div>
+                    <div class="cp-proof">
+                      <span><strong>18%</strong> less energy, on average, after 30 days</span>
+                      <span><strong>3 min</strong> to set up</span>
+                      <span><strong>$0</strong> extra hardware</span>
+                    </div>
+                  </div>
+                  <div class="cp-window" aria-hidden="true">
+                    <svg viewBox="0 0 360 400" fill="none">
+                      <rect x="14" y="14" width="332" height="372" rx="166" fill="#F8D46B"/>
+                      <circle cx="246" cy="112" r="46" fill="#F9B37A"/>
+                      <circle cx="246" cy="112" r="66" stroke="#F9B37A" stroke-width="2" opacity=".55"/>
+                      <path d="M14 300c64-56 128-76 196-64 58 10 92 38 136 86v64H14Z" fill="#7FA685"/>
+                      <path d="M14 332c72-52 152-54 236-18 42 18 70 38 96 56v16H14Z" fill="#2F5B3C"/>
+                      <path d="M92 292V116c0-43 35-78 78-78s78 35 78 78v176" stroke="#F8EEDB" stroke-width="12" stroke-linecap="round"/>
+                      <path d="M170 292V38" stroke="#F8EEDB" stroke-width="10"/>
+                      <path d="M92 202h156" stroke="#F8EEDB" stroke-width="10"/>
+                      <path d="M222 242v-44c0-24-17-42-40-42-22 0-40 17-40 40v14" stroke="#F8EEDB" stroke-width="9" stroke-linecap="round"/>
+                      <path d="M118 364c0-36 26-64 58-64 30 0 54 20 60 50" stroke="#F8EEDB" stroke-width="10" stroke-linecap="round"/>
+                      <path d="M290 208c18-6 30-2 40 12M280 186c14-2 22 4 28 14" stroke="#2F5B3C" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+                      <circle cx="74" cy="88" r="9" fill="#FFF6E6"/>
+                      <circle cx="106" cy="56" r="5" fill="#FFF6E6"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="cp-features">
+                  <div class="cp-card">
+                    <span class="cp-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="9" width="28" height="22" rx="7" fill="#F8D46B"/><path d="M10 20h7l3-6 4 12 3-6h4" fill="none" stroke="#23352A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    <h4>Reads the whole house</h4>
+                    <p>Works with the meter you already have. No smart plugs, no electrician.</p>
+                  </div>
+                  <div class="cp-card">
+                    <span class="cp-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="#F9B37A"/><path d="M20 11v9l6 4" fill="none" stroke="#23352A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    <h4>Schedules the awkward stuff</h4>
+                    <p>Runs heavy loads when your rate is low and pauses them when the grid asks.</p>
+                  </div>
+                  <div class="cp-card">
+                    <span class="cp-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="10" width="30" height="21" rx="6" fill="#B9D9CF"/><path d="m6 13 14 10 14-10" fill="none" stroke="#23352A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    <h4>Reports like a neighbour</h4>
+                    <p>One plain-English note a month: what changed, what it saved, what's next.</p>
+                  </div>
+                </div>
+                <div class="cp-foot"><span>Ridge Home Energy</span><span>Available in 14 states · Median across 2,300+ homes</span></div>
+              </article>
+            </div>
+
+            <div class="dir-captions">
+              <p class="dir-caption dir-caption--ledger"><strong>A · Ledger</strong> makes the promise feel like an honest utility statement: calm, transparent, audited. Risk: dry. Mitigated by warm paper, editorial type, and human phrasing.</p>
+              <p class="dir-caption dir-caption--signal"><strong>B · Signal</strong> makes the promise feel like a precise home instrument: live, measurable, in control. Risk: cold. Mitigated by domestic copy and one disciplined signal colour.</p>
+              <p class="dir-caption dir-caption--canopy"><strong>C · Canopy</strong> makes the promise feel like a gentle household habit: warm, doable, guilt-free. Risk: soft. Mitigated by real numbers, plain mechanism, and crafted illustration.</p>
+            </div>
+          </fieldset>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHOD -->
+    <section class="section section--ink method" id="method" aria-labelledby="method-title">
+      <div class="container">
+        <div class="section-meta section-meta--light"><span>03</span><span>The method</span><span class="meta-rule" aria-hidden="true"></span><span>Nine stages, one loop</span></div>
+        <div class="method-head reveal">
+          <h2 id="method-title" class="section-title section-title--light">How a senior designer<br><em>actually works.</em></h2>
+          <p class="method-intro">Not a straight line from brief to pixel-perfect artboard. A loop: make something, look at it honestly, find the root cause, change it, look again. The loop is not the obstacle to good work. It is the work.</p>
+        </div>
+        <ol class="method-steps reveal">
+          <li><span class="step-num">01</span><h3>Frame</h3><p>Turn the request into a problem: who, job, promise, proof, constraints, metrics, trade-offs. Write the assumption you could be wrong about.</p></li>
+          <li><span class="step-num">02</span><h3>Study</h3><p>Mine evidence, audit the category, write the real copy, and gather references from more than one world. Annotate what each teaches — and what not to copy.</p></li>
+          <li><span class="step-num">03</span><h3>Diverge</h3><p>Build three genuinely different directions for the same words. They must differ on composition, type, colour, material, pace, motion, and voice — not just paint.</p></li>
+          <li><span class="step-num">04</span><h3>Decide</h3><p>Score against the brief, not your mood. Choose the direction with the best fit and the risks you can carry. Write down the trade-off and the rejected options.</p></li>
+          <li><span class="step-num">05</span><h3>Systemise</h3><p>Turn the direction into tokens, type roles, colour roles, state matrices, and a signature idea carried through at least three touchpoints.</p></li>
+          <li><span class="step-num">06</span><h3>Build</h3><p>Make one complete vertical slice with real copy, real states, semantic HTML, accessibility, performance, and responsive behaviour. Then extend it.</p></li>
+          <li><span class="step-num">07</span><h3>Critique</h3><p>Render it. Look at screenshots. Describe before judging. Run keyboard, contrast, zoom, reduced-motion, content-stress, and performance checks. Fix root causes.</p></li>
+          <li><span class="step-num">08</span><h3>Refine</h3><p>Re-test what changed. Preserve the strengths. Stop polishing when no P0/P1 issues remain and the system holds across pages and states.</p></li>
+          <li><span class="step-num">09</span><h3>Ship &amp; learn</h3><p>Handoff with decisions, open risks, and verification evidence. Measure real behaviour, collect feedback, write the retrospective, feed the learning back.</p></li>
+        </ol>
+        <p class="method-loop reveal"><span aria-hidden="true">↺</span> Critique feeds the next round — and the next project.</p>
+      </div>
+    </section>
+
+    <!-- MANUAL -->
+    <section class="section section--paper manual" id="manual" aria-labelledby="manual-title">
+      <div class="container">
+        <div class="section-meta"><span>04</span><span>The manual</span><span class="meta-rule" aria-hidden="true"></span><span>15 chapters · 6 parts</span></div>
+        <div class="manual-head reveal">
+          <h2 id="manual-title" class="section-title">Fifteen chapters.<br>One way of <em>seeing.</em></h2>
+          <p class="manual-intro">Read in order for the full education, or jump by task using the reading paths in the orientation chapter. Every chapter has a short version for speed, the detail for depth, failure modes, exercises, and a checklist.</p>
+        </div>
+        {{MANUAL_INDEX}}
+      </div>
+    </section>
+
+    <!-- AGENTS -->
+    <section class="section section--surface agents" id="agents" aria-labelledby="agents-title">
+      <div class="container agents-grid">
+        <div class="agents-copy reveal">
+          <div class="section-meta"><span>05</span><span>For AI agents</span><span class="meta-rule" aria-hidden="true"></span><span>Operating contract</span></div>
+          <h2 id="agents-title" class="section-title">Point your agent<br>at the repo.<br>It reads <em>before</em> it renders.</h2>
+          <p class="lead"><code>AGENTS.md</code> is the machine-facing contract. It tells Codex, Claude Code, Cursor and any other coding agent to load the relevant chapters, frame the problem, explore three directions, build systems and real states, then prove the result in a rendered critique loop.</p>
+          <div class="agents-actions">
+            <a class="btn btn--ink" href="read/agent-contract.html">Read AGENTS.md</a>
+            <a class="btn btn--text" href="read/playbook-agent-workflow.html">The day-to-day workflow <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="small-note">The manual teaches judgment, not a house style. Agents working inside an existing product follow that product's tokens and patterns first — then apply the same quality gates.</p>
+        </div>
+        <div class="agent-terminal reveal" aria-label="How an agent uses this repository">
+          <div class="terminal-bar"><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>AGENT SESSION / READ → DECIDE → PROVE</span></div>
+          <ol class="terminal-steps">
+            <li><span class="t-num">01</span><div><code>read</code><p>AGENTS.md → design/00 → 01 → 02 → 03 → 11 → 12</p></div></li>
+            <li><span class="t-num">02</span><div><code>inspect</code><p>Existing tokens, components, routes, content, conventions.</p></div></li>
+            <li><span class="t-num">03</span><div><code>write</code><p>design-notes/00-brief.md · 01-content.md · 02-directions.md (×3)</p></div></li>
+            <li><span class="t-num">04</span><div><code>commit</code><p>One direction. Tokens first. Real copy. Every state. A signature idea.</p></div></li>
+            <li><span class="t-num">05</span><div><code>render</code><p>Screenshots 1440 / 768 / 390 / 320 + focus, error, empty, reduced motion.</p></div></li>
+            <li><span class="t-num">06</span><div><code>critique</code><p>Describe → score → diagnose → fix P0/P1 → re-render → compare.</p></div></li>
+            <li><span class="t-num">07</span><div><code>record</code><p>Decisions, evidence, what remains unverified, retrospective. Hand off honestly.</p></div></li>
+          </ol>
+          <div class="terminal-foot"><span class="terminal-cursor" aria-hidden="true"></span><span>Never claim a test you did not run. Never ship an unexamined default.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KIT -->
+    <section class="section section--paper kit" aria-labelledby="kit-title">
+      <div class="container">
+        <div class="section-meta"><span>06</span><span>The rest of the kit</span><span class="meta-rule" aria-hidden="true"></span><span>Playbooks · templates · sources</span></div>
+        <h2 id="kit-title" class="section-title reveal">Don't just read.<br><em>Run it.</em></h2>
+        <div class="kit-grid">
+          <a class="kit-item" href="read/playbook-new-project.html">
+            <span class="kit-kicker">Playbooks · 7</span>
+            <h3>Step-by-step procedures</h3>
+            <p>New project, landing page, product UI, brand identity, redesign, design review, and the coding-agent workflow.</p>
+            <span class="kit-link">Start with a playbook <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="kit-item" href="read/template-direction-card.html">
+            <span class="kit-kicker">Templates · 10</span>
+            <h3>Thinking on paper</h3>
+            <p>Creative brief, brand canvas, content model, direction card, reference analysis, page spec, decision log, critique scorecard, accessibility audit, retrospective.</p>
+            <span class="kit-link">Open the templates <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="kit-item" href="read/source-ledger.html">
+            <span class="kit-kicker">Sources · annotated</span>
+            <h3>What the evidence says</h3>
+            <p>The ten inspiration platforms, primary standards and research, practitioner guidance, anti-slop field studies — with evidence labels, observations, and caveats.</p>
+            <span class="kit-link">Read the source ledger <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="kit-item" href="read/learning-log.html">
+            <span class="kit-kicker">Learning log</span>
+            <h3>What changed my mind</h3>
+            <p>Eleven starting assumptions, what the evidence showed, what changed, and what remains uncertain. The record is open for correction.</p>
+            <span class="kit-link">Read the learning log <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-word">Atelier<span>.</span></p>
+          <p class="footer-tag">Taste is trained.<br>Judgment is practiced.<br>Design is decided.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <div>
+            <h2>Start here</h2>
+            <a href="read/orientation.html">Orientation</a>
+            <a href="read/agent-contract.html">Agent contract</a>
+            <a href="#method">The method</a>
+            <a href="#directions">One brief, three hands</a>
+          </div>
+          <div>
+            <h2>Form</h2>
+            <a href="read/foundations.html">Foundations</a>
+            <a href="read/typography.html">Typography</a>
+            <a href="read/color.html">Colour</a>
+            <a href="read/art-direction.html">Art direction</a>
+          </div>
+          <div>
+            <h2>Use</h2>
+            <a href="read/research-content.html">Research &amp; content</a>
+            <a href="read/interface.html">Interface</a>
+            <a href="read/motion.html">Motion</a>
+            <a href="read/branding.html">Brand &amp; identity</a>
+          </div>
+          <div>
+            <h2>Judge</h2>
+            <a href="read/divergence.html">Anti-generic</a>
+            <a href="read/critique.html">Critique</a>
+            <a href="read/inspiration.html">Inspiration sources</a>
+            <a href="read/source-ledger.html">Source ledger</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Version 1.0 · December 2026 · Built to be forked, cited, corrected, and improved.</p>
+        <p>Research observed 22 Dec 2026. Figures and third-party pages change. Sources are cited; nothing here is copied wholesale.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <div class="search-box">
+      <div class="search-head">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13 13 4.3 4.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <h2 id="search-title" class="visually-hidden">Search the manual</h2>
+        <input id="search-input" type="search" placeholder="Search chapters, playbooks, templates…" autocomplete="off" spellcheck="false" aria-controls="search-results" aria-describedby="search-hint">
+        <button type="button" class="search-close" aria-label="Close search">Esc</button>
+      </div>
+      <div id="search-results" class="search-results" role="listbox" aria-label="Search results"></div>
+      <p id="search-hint" class="search-hint"><kbd>↑</kbd><kbd>↓</kbd> to navigate <span>·</span> <kbd>Enter</kbd> to open <span>·</span> <kbd>Esc</kbd> to close</p>
+    </div>
+  </dialog>
+
+  <div class="sr-live" id="sr-live" role="status" aria-live="polite"></div>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
