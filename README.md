@@ -138,7 +138,9 @@ For the full experience (including `⌘K` search, which fetches a JSON index), r
 
 ### Deploying to GitHub Pages
 
-The repo includes [`.github/workflows/pages.yml`](.github/workflows/pages.yml): on a push to `main`, it runs the build, checks, and deploys `site/`. In GitHub, set **Settings → Pages → Source** to **GitHub Actions**. If your site lives at `https://user.github.io/repo/`, relative links work automatically. Replace the relative `og:image` paths with absolute URLs once you know your final domain (some social platforms require absolute image URLs).
+The repo includes an opt-in workflow template at [`docs/github-pages-workflow.yml`](docs/github-pages-workflow.yml). To enable automatic deployment, copy it to `.github/workflows/pages.yml`, push, and set **Settings → Pages → Source** to **GitHub Actions**. It builds the site, runs `npm run check`, and deploys `site/` on every push to `main`. If your site lives at `https://user.github.io/repo/`, relative links work automatically. Replace the relative `og:image` paths with absolute URLs once you know your final domain (some social platforms require absolute image URLs).
+
+*(Kept as a template rather than an active workflow in this initial repo: GitHub Actions was blocked by an account billing lock when the repo was created. The site itself builds, checks, and serves fine locally; activate the workflow once Actions is available.)*
 
 ---
 
@@ -166,7 +168,6 @@ package.json               # build/serve/check scripts (no dependencies)
 .cursor/
   rules/design-atelier.mdc
   skills/atelier/SKILL.md
-.github/workflows/pages.yml
 design/
   00-orientation.md        # design as a decision system; senior capabilities; five laws
   01-foundations.md        # perception, hierarchy, grid, proportion, balance, rhythm, composition
@@ -186,7 +187,9 @@ design/
 playbooks/                 # README + 7 procedures
 templates/                 # README + 10 templates
 references/                # source-ledger.md, learning-log.md
-docs/preview/              # screenshots used in this README (hero + three directions)
+docs/
+  preview/                 # screenshots used in this README (hero + three directions)
+  github-pages-workflow.yml # opt-in Actions workflow for GitHub Pages deployment
 scripts/
   build.mjs                # zero-dependency Markdown → site build + search index
   check.mjs                # static link/anchor/id/document checks
