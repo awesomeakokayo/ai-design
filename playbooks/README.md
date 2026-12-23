@@ -11,6 +11,7 @@ Step-by-step operating procedures that turn the manual into action. Each playboo
 | [`redesign.md`](redesign.md) | Redesigning an existing site/product without losing equity. |
 | [`design-review.md`](design-review.md) | Running a critique, audit, or AI self-critique loop. |
 | [`coding-agent-workflow.md`](coding-agent-workflow.md) | How an AI coding agent should use this repo day to day. |
+| [`source-and-remix-assets.md`](source-and-remix-assets.md) | Sourcing, licensing, transforming and crediting real images, 3D models, textures, icons, fonts and code — instead of rebuilding everything from scratch. |
 
 ## The universal loop
 

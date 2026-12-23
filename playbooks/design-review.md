@@ -18,6 +18,7 @@ Use to review an existing page/product, run a team critique, or perform structur
    - Check component state coverage; forms/labels/errors; navigation/focus; content stress.
    - Run accessibility checks (keyboard, zoom, contrast, reduced motion, targets, names) and performance signals.
    - Apply the Default Audit (Chapter 11) and logo-swap test.
+   - **Asset & licence audit:** for every third-party-looking image, 3D model, texture, icon, font, code or illustration, check whether it is (a) genuinely bespoke, (b) licensed and transformed, or (c) unclear/bad theft. Verify ledger rows, credits, editorial/no-AI/release restrictions, image/3D performance, fallbacks, alt text, and whether raw downloads were art-directed or merely dumped in. Flag unknown-provenance or unlicensed assets as P0/P1 (`playbooks/source-and-remix-assets.md`, `templates/asset-ledger.md`).
 4. **Score with evidence (10 min):** use the working rubric (Chapter 12 §4). Each criterion gets 0–4 + one line of evidence. Note the score shape (e.g. high design/low usability).
 5. **Diagnose & prioritise (10–15 min):** cluster issues by root cause; assign P0–P3; choose top 3–5 fixes with highest leverage. Separate structural changes from polish. Avoid laundry lists of 40 nitpicks.
 6. **Present & agree next steps (10 min):** strengths to preserve, top issues with evidence, recommended fixes, what success looks like after fixes, what needs user testing vs. expert judgment.
@@ -85,5 +86,6 @@ Does it meet the brief? Biggest strength, biggest risk, overall score.
 - [ ] Tests run: 5-second/first-click, squint, logo-swap, Default Audit, keyboard, zoom, contrast/CVD, reduced motion, content stress, performance, copy read-aloud.
 - [ ] Issues clustered by root cause and ranked P0–P3; top 3–5 fixes chosen; strengths to preserve named.
 - [ ] Rubric scored with evidence; no fabricated tests/metrics.
+- [ ] Asset ledger/credits checked; every sourced asset licensed, recorded, transformed and credited; no unknown-provenance or raw-dumped assets.
 - [ ] Fixes implemented and re-tested; before/after captured.
 - [ ] Open questions and user-research needs recorded in a decision log.

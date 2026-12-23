@@ -80,18 +80,20 @@ This manual states strong opinions because vague advice produces vague work. But
 - **Contrast is a resource.** Spend it on what matters. If everything is bold, bright, large, and animated, nothing is.
 - **Restraint is a move, not a religion.** Minimalism is not automatically good. Maximalism is not automatically bad. The question is whether the intensity is purposeful, coherent, and usable.
 - **Specificity beats novelty.** A strange idea that could belong to any product is still generic. A familiar structure with copy, imagery, and details that could only belong to *this* product can be unforgettable.
+- **Borrow like an artist; don't reinvent the wheel.** Nothing worth making starts from zero. Improve, remix, and recombine what others have already made — images, 3D models, textures, type, code, and ideas — under clear licences and with credit. Originality is what you add, combine, and transform, not a ban on using what exists.
 - **Accessibility is design, not compliance.** If a design only works for a young, sighted, mouse-using person on a fast connection, it is a prototype, not a finished design.
 - **You are not your first draft.** Treat every output as material to be edited. The critique chapter gives you the tools.
 
-### Five laws for the working agent
+### Six laws for the working agent
 
 These are the compact rules. Each is expanded in the chapter named beside it.
 
 1. **Read before you render.** Frame the problem, study real content and context, and look at actual references before choosing a visual direction. → *Orientation, Research, Inspiration.*
 2. **Make decisions traceable.** For every major choice, be able to finish the sentence: "We chose X rather than Y because Z about our people, purpose, content, or constraints." → *Branding, Divergence, Critique.*
-3. **Diverge widely, then commit narrowly.** On new work or redesigns, develop at least three genuinely different directions before you refine one. If they share the same skeleton, they are not directions. → *Divergence.*
-4. **Build systems, not screens.** Tokens, type roles, colour roles, state matrices, and content patterns make quality repeatable. → *Systems, Web Craft.*
-5. **Prove it in critique.** Test hierarchy, content extremes, accessibility, motion, and performance; fix the biggest problem first; know when to ship. → *Critique, Web Craft.*
+3. **Borrow like an artist, then transform.** Humans do not create from a vacuum. Audit and source real images, 3D models, textures, icons, fonts, code, and ideas from reputable, usable-licence places; study them, credit them, remix them, and add value. Never plagiarise or pass someone else's work off as your own. → *Art Direction, Divergence, Source & Remix.*
+4. **Diverge widely, then commit narrowly.** On new work or redesigns, develop at least three genuinely different directions before you refine one. If they share the same skeleton, they are not directions. → *Divergence.*
+5. **Build systems, not screens.** Tokens, type roles, colour roles, state matrices, and content patterns make quality repeatable. → *Systems, Web Craft.*
+6. **Prove it in critique.** Test hierarchy, content extremes, accessibility, motion, and performance; fix the biggest problem first; know when to ship. → *Critique, Web Craft.*
 
 ## 6. What we learned by actually studying the sources
 
@@ -105,6 +107,7 @@ This repository is not a transcription of received wisdom. The ten inspiration s
 | "More motion and smooth scrolling feel premium." | Material suggests 200–500ms for most transitions and faster exits; Apple asks for purposeful, brief, optional motion; `prefers-reduced-motion` is a required design state. Heavy smooth-scroll stacks add JavaScript, accessibility risk, and INP cost. | Motion is **explanation and feedback**. The best motion is often the one you remove. |
 | "Type pairing is a matter of picking two pretty fonts." | Google Fonts' framework pairs for distinction *and* harmony, uses form models, optical sizes, x-height, and contrast; halation makes light-on-dark text look bolder; body line height, measure, and weight interact. | Typography is an **engineering system** judged by reading, not a mood board. |
 | "One great design should fit every brand." | Details.so's featured production sites for similar digital businesses arrived in radically different visual worlds: Sphere's white, high-contrast serif restraint; Corridor's warm paper, deep green field, and blunt human headline; Motive's dark industrial instrument panel; Afternow's monochrome, monospaced B2B editorial. | Different strategies demand **different forms**. The goal is fit, not a universal style. |
+| "To be original, an AI must create every asset from scratch." | Austin Kleon's *Steal Like an Artist*: "nothing is original… all creative work builds on what came before"; good theft studies, credits, remixes, transforms, and steals from many, while bad theft degrades, skims, copies one source, or plagiarises. Designers routinely use licensed photography, 3D models, textures, icons, fonts, and code — and improve them. | **Source, curate, transform, credit.** Bespoke creation is for the part that must be uniquely yours — never a fallback for lack of research. Record every sourced asset, its licence, and your changes. |
 
 ### Limits and honesty
 
@@ -112,6 +115,7 @@ This repository is not a transcription of received wisdom. The ten inspiration s
 - Several major sites are JavaScript-heavy and dynamic. Where a screenshot was unreliable, the rendered DOM, computed styles, visible copy, and public documentation were used instead. Observations are labelled in the ledger as "observed 2026-12-22" rather than treated as timeless truths.
 - Anti-slop statistics come from self-published studies with different samples and methods. They are useful as directional evidence about *how* outputs converge, not as universal laws about what all AI or all humans do.
 - Web standards and guidelines evolve. WCAG 2.2 is used as the accessibility baseline because it is the current W3C Recommendation and the one referenced by legal and procurement practice; APCA is treated as a perceptual second opinion, not a replacement for conformance.
+- Asset licences vary per item and change over time. "Free to download" is not the same as "free to use commercially", "no attribution required", or "cleared for logos, merchandise, or AI training". Verify the licence on the source page at download time, keep the evidence in the asset ledger, and get legal advice for high-risk uses. Nothing here is legal advice.
 - No repository can make an agent a senior designer by itself. This one gives an agent the **standards, vocabulary, process, and critique habits** of one. Judgment still has to be exercised, project by project, and written back.
 
 ## 7. How to use this manual

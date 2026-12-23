@@ -220,6 +220,17 @@ Google's Core Web Vitals thresholds at the 75th percentile (mobile and desktop s
 - Third parties: each one must have a named owner and justification; audit quarterly.
 - Measure with Lighthouse in CI for lab baselines, but prioritise **real-user field data** (CrUX/RUM, web-vitals) at 75th percentile.
 
+### 3D models, textures, and sourced assets on the web
+
+Sourcing real images, 3D models, textures, icons and code is smart; shipping them raw is not. Optimise and integrate every downloaded asset as carefully as bespoke work (see `playbooks/source-and-remix-assets.md` and `design/08-art-direction.md` §7–8).
+
+- **3D delivery format:** prefer **glTF 2.0 / GLB**; compress geometry with **Draco** or **Meshopt**, textures with **KTX2 / Basis Universal** where supported; remove unused animations/cameras and oversized textures. Starting budget: a hero GLB around **≤ 1.5–3MB** and **≤ 75–150k triangles**; props/background models far smaller. If a 2D image or SVG explains the idea better, don't ship WebGL at all.
+- **Load late, render only when needed:** keep Three.js / React Three Fiber / model-viewer out of the critical path; dynamically import the 3D chunk and load the model only near the viewport or after a "View in 3D" action. Show a poster image first; use `frameloop="demand"` or stop the render loop when offscreen/hidden; `IntersectionObserver` to pause/resume; `dispose()` geometries, materials, textures and render targets on unmount; handle WebGL context loss with a static fallback.
+- **Accessible by construction:** give the canvas/container an accessible name and description; provide a 2D image or text spec that carries the essential information; never hide critical data only in WebGL; make essential interactions keyboard-operable; no forced auto-rotation; use a static poster under `prefers-reduced-motion: reduce`; avoid mouse-following 3D/camera parallax that triggers discomfort.
+- **Hotlinking vs. hosting:** download licensed assets, optimise and self-host them. Hotlinking stock CDNs or random URLs is fragile, leaks referrers, can break the layout and may violate terms. Keep unmodified masters outside the public build; ship only final derivatives.
+- **Images, textures, icons, fonts, code:** responsive `srcset`/`sizes`, modern formats, explicit dimensions, `alt`, lazy-loading below fold; 2D textures sized to on-screen resolution (not 8K); icon libraries tree-shaken or SVG-sprited; font subsets; open-source libraries wrapped in your components/tokens with licence notices retained. Audit third-party embeds (3D viewers, maps, chat, video) for weight, privacy/consent, INP, and fallbacks.
+- **Measure it:** bundle analysis, Lighthouse/WebPageTest lab runs, real-device throttling, and field RUM. A beautiful sourced asset that adds 3 seconds to LCP or 1MB of JS has hurt the design.
+
 ## 6. Typography and colour implementation details
 
 ### Fonts
@@ -389,6 +400,7 @@ dialog.addEventListener('close', () => {
 - [ ] Forms: persistent labels, autocomplete, error summary + inline messages, accessible auth/paste, preserved entries.
 - [ ] Motion: reduced-motion variant tested; transforms/opacity; interruptible; no scroll hijack; no autoplay audio.
 - [ ] Images: AVIF/WebP + fallbacks, srcset/sizes, width/height/aspect-ratio, hero preload/high priority, lazy below fold, alt text.
+- [ ] Sourced assets self-hosted/optimised, transformed into the art direction, licence/credits recorded; 3D uses GLB + compression, lazy loading, poster/2D fallback, accessible description, reduced-motion static state.
 - [ ] Fonts: WOFF2, subset/variable, limited files, preload critical, font-display + fallback metrics, no faux styles.
 - [ ] Core Web Vitals targets & budgets set; third parties audited; INP/long tasks managed; CLS sources eliminated.
 - [ ] Metadata: titles/descriptions, canonical, OG image, favicon/app icons, sitemap/robots, structured data where true.

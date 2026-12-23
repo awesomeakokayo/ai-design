@@ -26,6 +26,12 @@
 
 **Art direction** — The deliberate definition of a coherent visual world: medium, composition, light/tone, colour, shape/texture, subject/casting, motion, tone. More specific than mood. *(08)*
 
+**Asset audit** — Checking what real images, 3D models, textures, icons, illustrations, fonts, code or data already exist in the project or under usable licences **before** deciding to create from scratch. The first step of sourcing; see *Steal like an artist*. *(08, Source & Remix playbook)*
+
+**Asset ledger** — A project record of every sourced asset: source URL, creator, licence + URL, date downloaded, required attribution, modifications, restrictions and where used. Template: `templates/asset-ledger.md`. Sits beside `CREDITS.md`. *(Source & Remix playbook)*
+
+**Attribution** — Crediting the creator/source of a work as required by its licence (e.g. CC BY: title, author, source link, licence link, indication of changes). Required attribution is a legal condition, not a courtesy; optional credit is still good practice. *(Source & Remix playbook)*
+
 **Atomic Design** — Brad Frost's composition vocabulary: atoms → molecules → organisms → templates → pages. Useful mental model, not a rigid law. *(09)*
 
 **Autocomplete / autofill** — Browser/OS assistance filling common fields from semantic `autocomplete` attributes; important for accessibility and form completion. *(05, 10)*
@@ -68,6 +74,10 @@
 
 **Card** — A bounded container for a meaningful repeated content unit. Use when grouping isn't already clear; avoid nesting and reflexive shadows/rounding. *(05)*
 
+**CC0 (Creative Commons Zero)** — A public-domain dedication allowing use, modification and commercial redistribution without attribution (e.g. Poly Haven, ambientCG, Kenney, Art Institute of Chicago Open Access). Even CC0 assets should be logged for provenance; other rights (trademarks, people, property) may still apply. *(Source & Remix playbook)*
+
+**CC BY / BY-SA / BY-NC / BY-ND** — Creative Commons licence conditions: **BY** = attribution required; **SA** = derivative works must use the same licence (ShareAlike); **NC** = non-commercial only; **ND** = no derivatives. Combinations apply (e.g. CC BY-NC-SA). Check the exact item licence; these differ from CC0. *(Source & Remix playbook)*
+
 **Cascade layers (`@layer`)** — CSS at-rule to organise reset, tokens, base, layout, components, utilities, overrides without specificity wars. *(10)*
 
 **Clamp (`clamp(min, preferred, max)`)** — CSS function for fluid type/spacing within bounds; keep body measure controlled and test endpoints. *(02, 10)*
@@ -104,6 +114,8 @@
 
 **Design system** — Shared principles, tokens, components, patterns, docs, and governance enabling consistent, accessible, efficient design at scale. *(09)*
 
+**Derivative work** — A new work that adapts, transforms, remixes or builds upon an existing work. Many licences require attribution, ShareAlike or permission for derivatives; "editorial-only" and "no-derivatives" terms restrict them. *(Source & Remix playbook)*
+
 **Design token** — A named design decision stored as data (colour, dimension, typography, motion) with primitive → semantic → component layers. DTCG 2025.10 is the first stable specification. *(09)*
 
 **Distinctive asset** — A cue (colour, shape, character, type, motion, sound, phrase) uncommon in the category, simple to repeat, meaningful, and flexibly usable, which becomes linked to a brand through consistent use. *(07)*
@@ -119,6 +131,8 @@
 **Easing** — The rate curve of a transition (linear, ease-out, ease-in, ease-in-out/standard, emphasized, spring). Entrances usually decelerate; exits accelerate; moves within screen use standard/emphasized. *(06)*
 
 **Elevation** — Perceived layer height, expressed via surface tint, shadow, or material. Dark themes usually raise surfaces by lightening, not adding heavy shadows. *(03, 09)*
+
+**Editorial licence / editorial use** — A limited licence allowing use only in editorial/commentary contexts (e.g. news, criticism, documentary), not in commercial advertising, promotion or merchandising. Common on Sketchfab; check each model. *(Source & Remix playbook)*
 
 **Empty state** — What people see when there is no data/content yet or no results. Explain the space and give a next step; distinguish "nothing yet" from "no results" and "failed." *(05)*
 
@@ -156,6 +170,8 @@
 
 **Gestalt principles** — Perception principles: proximity, similarity, common region, continuity, closure, figure/ground, symmetry/order. *(01)*
 
+**Good theft / bad theft** — Austin Kleon's distinction in *Steal Like an Artist*: good theft honours, studies, steals from many, credits, transforms, remixes and mashes up; bad theft degrades, skims, steals from one, plagiarises, imitates and rips off. Borrow widely, add value, never pass off. *(00, 08, 11, Source & Remix playbook)*
+
 **Golden ratio (φ ≈ 1.618)** — A mathematical ratio sometimes claimed to be universally beautiful or architecturally ubiquitous. Empirical evidence for special aesthetic superiority is fragile/contested; use proportion deliberately rather than mystically. *(01, 02, 12)*
 
 **Grid system** — Columns/modules/gutters/margins providing alignment, rhythm, and speed; a tool to be broken intentionally. *(01)*
@@ -175,6 +191,8 @@
 **Hierarchy (visual)** — The deliberate ordering of importance via scale, weight, colour/contrast, space, and position. One primary focal point per frame. *(01)*
 
 **HIG (Human Interface Guidelines)** — Apple's design guidance across platforms (layout, typography, colour, motion, materials, accessibility, components). *(05)*
+
+**Hotlinking** — Serving an asset directly from someone else's server/CDN. Fragile (link rot, referrer/privacy leakage), performance-unpredictable, and often against terms. Download cleared assets, optimise, and self-host. *(10, Source & Remix playbook)*
 
 **Hover state** — Visual response when a pointer is over an element. Enhancement only; never hide essential info/actions behind hover; sticky hover can be an issue on touch. *(05)*
 
@@ -248,6 +266,8 @@
 
 **Motion signature** — The describable, repeatable way a brand moves: easing character, timing feel, transition patterns, what never moves. *(06)*
 
+**Model release / property release** — Permission from an identifiable person (model release) or property owner (property release) to use their likeness/place in specified contexts, especially advertising. A stock licence does not automatically include these; check the item. *(Source & Remix playbook)*
+
 **Motion tokens** — Named durations/easings/distances for consistent, accessible motion (including reduced-motion overrides). *(06, 09)*
 
 **Mood board** — A collection of visual references expressing a desired feel. A starting point only; not art direction until decisions and style frames are made. *(08)*
@@ -296,6 +316,8 @@
 
 **Proportion** — Relationship between dimensions/scale; consistent ratios create coherence. Use systems intentionally, not superstitiously. *(01)*
 
+**Public domain** — Works not protected by copyright (expired, waived, or ineligible), free to use without permission. Public-domain status can vary by country; trademarks, personality rights, and cultural restrictions may still apply. *(Source & Remix playbook)*
+
 **Prototype** — A reduced-fidelity artefact built to answer a specific question; fidelity should match the question (paper for flows, code for motion/feasibility, etc.). *(playbooks/new-project)*
 
 ## Q
@@ -314,6 +336,8 @@
 
 **Reflow (WCAG 1.4.10)** — Content fits 320px equivalent width without 2D scrolling for vertical content. *(05, 10)*
 
+**Remix / mash-up** — Combining or transforming existing works, ideas, or assets into something new. Good theft remixes from many sources, credits them, and adds value; bad theft copies one source and calls it original. *(00, 11, Source & Remix playbook)*
+
 **Responsive images (`srcset`, `sizes`, `<picture>`)** — Serving the right image size/crop for viewport/DPR/art direction; essential for performance and composition. *(08, 10)*
 
 **Rhythm (design)** — Patterned repetition/variation across space and time: spacing, type, section pacing, motion tempo. *(01, 06)*
@@ -331,6 +355,14 @@
 **Semantic tokens** — Design tokens named for role/intent (`text-muted`, `action-primary-bg`), mapped to primitives and themeable. *(09)*
 
 **Severity rating** — Ranking issues by impact (e.g. 0–4 heuristic scale or P0–P3) to prioritise fixes. *(12)*
+
+**ShareAlike (SA)** — A copyleft condition in licences like CC BY-SA: derivative works must be released under the same or a compatible licence. Check before editing/compositing SA assets into proprietary work. *(Source & Remix playbook)*
+
+**Signature idea vs. commodity asset** — Originality budget principle: make bespoke work for what must be uniquely yours (mark, hero concept, key illustration, signature interaction); source and transform real licensed resources for supporting imagery, 3D props, textures, icons, fonts, and code. *(08, Source & Remix playbook)*
+
+**Steal like an artist** — Austin Kleon's principle that nothing is original and all creative work builds on what came before: study, credit, remix, mash up, and transform; steal from many sources, not one; never plagiarise. Applied to design, it means sourcing real licensed assets and improving them with art direction instead of reinventing every wheel. *(00, 08, 11, Source & Remix playbook)*
+
+**Stock licence** — Terms under which a stock photo/3D/illustration library permits use (e.g. Pexels, Pixabay, Unsplash, Sketchfab, CC licences). "Free" or "royalty-free" does not mean unrestricted: check commercial use, modification, attribution, resale, endorsement, trademarks, people, and AI-training terms per item. *(Source & Remix playbook)*
 
 **Signature idea** — One memorable, ownable, strategically linked detail/rule carried across multiple touchpoints. *(11)*
 

@@ -62,9 +62,9 @@ Photography is often the biggest visual asset cost and the biggest source of gen
 | Source | Best for | Risks | Direction controls |
 | --- | --- | --- | --- |
 | **Commissioned photography** | Brand-defining hero images, real people/places/product, campaigns. | Cost, lead time, production complexity. | Highest: brief, casting, styling, crop, processing. |
-| **Curated stock / specialist libraries** | Secondary imagery, textures, backgrounds, specific objects, early concepts. (See e.g. MaxiBestOf's CDN assets as a pointer to preview sources; licensing must be checked individually.) | Genericness; same image appearing on competitors; unclear licenses; models may not reflect your audience. | Select for specificity; art-direct colour grade/crop; combine with original graphics; avoid obvious stock tropes. |
+| **Curated stock / specialist libraries** | Real photography, textures, 3D models, HDRIs, illustrations and icons — often the strongest raw material for supporting visuals. Use legitimate sources like Pexels, Pixabay, Unsplash, Poly Haven, ambientCG, Kenney, Sketchfab, open-access museum collections. | Genericness when dropped in raw; same image appearing on competitors; unclear or item-specific licences; models may not reflect your audience. | Source deliberately, then art-direct: crop, grade, composite, re-light, pair with bespoke graphics; avoid obvious tropes; verify licence per item; record in the asset ledger. See §7 and `playbooks/source-and-remix-assets.md`. |
 | **User/customer content** | Authentic product-in-use, community proof, UGC. | Quality inconsistency, rights/consent, privacy. | Clear consent, curation, consistent editing, credit. |
-| **AI-generated imagery** | Early mood frames, abstract textures, backgrounds, placeholder illustration, speculative image exploration. | Generic glossy aesthetics; anatomical/text errors; biased/default casts; uncanny details; unclear copyright; ethical concerns about training data and artist consent; audience trust if undisclosed. | Use as a sketch tool, not a substitute for art direction. Disclose material AI use where required/preferred. Never generate fake real people, fake testimonials, fake press logos, or counterfeit product evidence. Retouch/art-direct outputs; prefer bespoke vector/diagram/typographic visuals for brand-critical assets. |
+| **AI-generated imagery** | Early mood frames, abstract textures, backgrounds, placeholder illustration, speculative image exploration. | Generic glossy aesthetics; anatomical/text errors; biased/default casts; uncanny details; unclear copyright; ethical concerns about training data and artist consent; audience trust if undisclosed. | Use as a sketch tool, not a substitute for art direction or sourcing real licensed work. Disclose material AI use where required/preferred. Never generate fake real people, fake testimonials, fake press logos, or counterfeit product evidence. Retouch/art-direct outputs; prefer sourced real material or bespoke vector/diagram/typographic visuals for brand-critical assets. |
 | **Own captures (phone/studio)** | Product shots, team/process documentation, textures, real materials, behind-the-scenes. | Amateur lighting/composition if unplanned. | Apply the same brief at a lighter scale; edit consistently; use as authentic brand proof. |
 
 **On presentation and mockups:** an isometric laptop on a pastel pedestal with floating UI cards says nothing about your product. If you show UI, show it in the actual product context with real tasks and content, or don't use a mockup at all. Dribbble-style presentation can inspire craft, but it is not evidence of a working, accessible product.
@@ -178,7 +178,53 @@ Generative art (algorithms producing visuals from seeds/data) can make a brand's
 - **It is cheap and safe.** Avoid heavy WebGL/three.js bundles for a decorative background; use canvas/SVG/procedural CSS where sufficient; seed deterministically for reproducibility; respect reduced motion and data preferences.
 - **It is documented.** What each parameter means, how to generate variants, usage rules, asset export specs.
 
-## 7. Image production, performance, and accessibility
+## 7. Steal like an artist: source, curate, transform
+
+> **The principle.** Do not create everything from scratch by reflex. Austin Kleon's *Steal Like an Artist* reminds us that "nothing is original… all creative work builds on what came before," and that the difference between good and bad theft is **study, credit, remix, mash-up and transformation** versus **skimming, copying one source, imitating, ripping off or degrading it**. Humans source real images, 3D models, textures, icons, fonts and code — then make them their own through selection, art direction, combination and added ideas. An AI agent should work the same way.
+
+**Two bad defaults to unlearn:**
+
+1. **"I must invent every pixel myself."** That produces weaker placeholders and ignores the commons of human work. Bespoke creation is for the **signature idea** — the mark, the hero concept, the key illustration, the one moment that must be uniquely yours — not for commodity raw material.
+2. **"Anything online is free to use."** Access is not a licence. Bad theft is copying one source's layout/assets/copy/mark, using Google-Images finds with no provenance, violating editorial/no-AI/no-derivative terms, or hiding where things came from. Good theft credits generously and keeps receipts.
+
+### Source what is commodity; create what is signature
+
+| Layer | Default approach |
+| --- | --- |
+| Brand mark, hero concept, signature illustration, key interaction | **Bespoke** or heavily transformed from multiple sources. |
+| Supporting photography, 3D props, HDRIs, textures, environment | **Source under a usable licence, then art-direct** (crop, grade, re-light, re-texture, composite, annotate). |
+| Icons, primitives, code patterns, fonts | **Use a reputable library, then customise tokens, key icons and behaviour** so it belongs to the brand. |
+| Real people, places, product, proof | **Real captures / commissioned work / verified sources** — never fake evidence. |
+
+### The good-theft workflow (short form)
+
+1. **Brief the asset** like a creative director: subject, mood, composition, light/colour, output sizes, performance budget, link to the signature idea.
+2. **Audit before inventing:** check project/client assets first, then search open/CC0 sources, free-licence stock, and paid marketplaces. Shortlist 3–5 per asset.
+3. **Verify the exact licence before download:** commercial use, derivatives, attribution, ShareAlike/editorial/no-AI terms, identifiable people, property, trademarks, and AI-training restrictions. Unknown provenance = do not ship.
+4. **Download the master and log it immediately** in `design-notes/assets.md` (template: `templates/asset-ledger.md`): source URL, creator, licence + URL, date, required credit, restrictions, planned use.
+5. **Transform it:** crop/grade/duotone, combine multiple images, cut out and composite, re-light and re-texture a 3D scene, restyle an illustration, wrap primitives in your tokens. A raw download is raw material, not a finished design; transformation is where your contribution begins.
+6. **Integrate and credit:** apply the same palette, grain, crop ratio, shape language and signature device as bespoke work; publish required attribution in `CREDITS.md` and link it from the site/deliverable. Even when attribution is optional (CC0, Pexels, Pixabay, Poly Haven…), log the source.
+
+### 3D and web-ready resources
+
+- **Formats:** deliver **glTF 2.0 / GLB** where possible; compress geometry with **Draco** or **Meshopt** and textures with **KTX2 / Basis**; strip unused cameras, animations, and oversized textures.
+- **Starting budgets:** a hero GLB around **≤ 1.5–3MB** and **≤ 75–150k triangles** is a reasonable web target; background props should be much smaller. If a 2D image, SVG diagram or short video communicates the idea better and faster, use that instead. Source budget is part of art direction.
+- **Art-direct the model:** re-light, re-texture, recolor, restage the camera, composite with page graphics and type; avoid embedding a raw demo viewer. Use 3D when spatial understanding, product form, or material/depth is the idea — not as decoration.
+- **Resilience & inclusion:** poster image first, lazy-load the 3D chunk/model near viewport or on request, pause offscreen, handle WebGL context loss, provide a 2D/text equivalent of key information, accessible name/description, keyboard support for essential interactions, no forced auto-rotation, and a static/reduced-motion variant. Test on a mid-range phone and watch INP/bundle size.
+- **HDRIs and textures:** Poly Haven and ambientCG are excellent first stops (CC0); use HDRIs for consistent image-based lighting on sourced models, and PBR texture sets to make sourced geometry match the brand's material world. Re-tile, tint, mask or blend; never let a busy texture sit behind text without a protected ground.
+
+### Where to look (always verify the exact item)
+
+| Need | Good starting points | Typical licence notes |
+| --- | --- | --- |
+| Photos / video | Pexels, Pixabay, Unsplash, Openverse, Wikimedia Commons, Art Institute of Chicago Open Access, The Met Open Access, Smithsonian Open Access, NASA | Free commercial use with restrictions (no unaltered resale, no implied endorsement, no trademark use); CC BY/SA may require attribution/ShareAlike; check each item. |
+| 3D models / HDRIs / textures | Poly Haven (CC0), ambientCG (CC0), Kenney (CC0), Poly Pizza (CC per model), Sketchfab (mixed free CC + paid standard/editorial), NASA 3D Resources | Check per model; editorial-only cannot be used commercially/promotionally; no standalone redistribution; no scraping or AI-training use where terms forbid it. |
+| Illustrations / icons | unDraw (free commercial/personal, no attribution; **no AI training**, no redistribution as packs), Lucide, Phosphor, Heroicons, Material Symbols | Respect no-AI/no-scraping terms; customise to avoid library defaults; brand logos inside illustrations remain trademarks. |
+| Fonts / code | Google Fonts, Fontshare, foundries; shadcn/ui, Radix UI, Tailwind CSS, Three.js, React Three Fiber, Motion | Keep licence/attribution notices; verify current licence/terms of each dependency; never ship untouched defaults. |
+
+The full, verified directory with licence details and caveats is in [`playbooks/source-and-remix-assets.md`](../playbooks/source-and-remix-assets.md). Standing rules: **never use Google/Pinterest images with no licence; never pass one artist's work off as yours; never feed restricted assets into AI training; never imply endorsement by a depicted person or brand; when in doubt, choose a clearer licence or make it bespoke.**
+
+## 8. Image production, performance, and accessibility
 
 Art direction includes how images ship. A 4MB hero PNG can undo a brilliant visual direction at the moment of load.
 
@@ -193,12 +239,13 @@ Art direction includes how images ship. A 4MB hero PNG can undo a brilliant visu
 - **Asset organisation:** name files by content, not `final_final_v2.png`; store masters, licences, alt text, and credits alongside; document crop rules.
 - **Image QA:** check on mobile, high-DPI, dark mode, reduced data, slow network, and with images disabled (alt text/fallback still makes sense); check file weight; check CLS.
 
-## 8. AI-default visual language (and what to do instead)
+## 9. AI-default visual language (and what to do instead)
 
 | Default | Why it reads generic | Alternative |
 | --- | --- | --- |
-| Glossy 3D blobs / abstract gradient shapes floating in space | High-frequency AI/stock imagery; says nothing specific; costly to download. | Bespoke diagrams, typographic compositions, real materials, or a disciplined illustration system. |
-| Generic stock "diverse team around laptop / handshake" | Signals "stock photo" immediately; no real story. | Commission real people/places, document actual work, or use illustration/photography with specific art direction. |
+| Glossy 3D blobs / abstract gradient shapes floating in space | High-frequency AI/stock imagery; says nothing specific; costly to download. | Art-directed sourced 3D scenes, real materials, bespoke diagrams, typographic compositions, or a disciplined illustration system. |
+| Generic stock "diverse team around laptop / handshake" | Signals "stock photo" immediately; no real story. | Art-direct a real licensed photo (specific setting, crop, grade, context), commission real people/places, document actual work, or use illustration with a point of view. |
+| "Everything must be made from scratch to be original" | Produces weak placeholders, slow delivery and ignored commons; confuses creation with art direction. | Source commodity material under clear licences (photos, 3D, textures, icons, patterns), transform it into your world, and reserve bespoke work for the signature idea. |
 | Identical icon tile above every feature heading | Template feature-grid residue. | Strong type, varied content formats, icons only where they aid recognition. |
 | Mixed icon sets / emoji as interface icons | Inconsistent optical weight, tone, and accessibility. | One icon family, optical sizes, custom key icons, labels. |
 | Random Memphis-style blobs and squiggles | Decoration disconnected from brand/product. | Shape grammar derived from the brand idea; repeated signature device with a job. |
@@ -207,7 +254,7 @@ Art direction includes how images ship. A 4MB hero PNG can undo a brilliant visu
 | Every section has a different random image style | No art direction; feels assembled from a stock search. | Two or three defined image modes (hero, detail, human) within one treatment system. |
 | No share image / broken favicon / inconsistent social cards | Unfinished at the edges where people first meet the link. | Design OG images (1200×630), favicons/app icons, and social templates as part of the identity. |
 
-## 9. Art direction exercises
+## 10. Art direction exercises
 
 1. **Write a photo brief for a no-photo product.** Choose a service with no obvious visual subject (e.g. tax software, insurance). Write the 8 decisions and a 6-shot photo/illustration plan that makes the intangible visible without clichés.
 2. **Metaphor sprint.** For the concept "trust", write 15 visual metaphors, eliminate the first 10 obvious ones (shield, handshake, lock, umbrella, anchor…), sketch the remaining 5 as thumbnails. Pick the most specific to the brand.
@@ -215,22 +262,28 @@ Art direction includes how images ship. A 4MB hero PNG can undo a brilliant visu
 4. **Icon audit.** Find a product UI and list all icons. Count families, sizes, optical inconsistencies, unlabelled icon-only actions. Redraw three key icons on a 24px grid (20px live area) with labels and test at 16px.
 5. **Chart makeover.** Take a cluttered chart (or make one from public data). Rewrite its title as an insight, remove unnecessary ink, highlight one point, add direct labels, and test in greyscale/CVD simulation.
 6. **Share card.** Design a 1200×630 Open Graph image and a 32×32 favicon for a project using the same visual language. They should be recognisable as the same brand at two radically different scales.
+7. **Source-and-transform study.** Pick one product concept. Source three real assets under clear licences (e.g. a Pexels photo, a Poly Haven HDRI/prop, an open-access museum image or an unDraw illustration). Log each in the asset ledger, then transform all three with crop, grade, colour, composition and typographic overlays so they feel like one art direction. Compare with the raw originals: what did *you* add? Which asset would you replace with bespoke work?
+8. **Good-theft audit.** Take a page you made or admire. For every third-party-looking asset, identify (or hypothesise) source, licence, credit and transformation. Mark each as *good theft*, *bad theft*, or *unclear*. What would you replace, credit, or transform before shipping?
 
-## 10. Art direction checklist
+## 11. Art direction checklist
 
 - [ ] Eight art-direction decisions documented (medium, composition/crop, light/tone, colour, shape/texture, subject/casting, motion, tone) and tied to strategy.
 - [ ] 2–3 territories explored with real references and style frames using real content; one chosen for defensible reasons.
+- [ ] Asset audit run before inventing: project/client assets and at least two external source types considered; bespoke creation reserved for signature work or where no suitable licensed asset exists.
 - [ ] One signature device/motif with a job, repeated coherently across touchpoints.
 - [ ] Photography/illustration brief specific enough for a third party to execute; casting/representation considered; rights secured.
 - [ ] Illustration system has concept-first process, defined grammar, primitives, detail levels, and usage rules; reads at thumbnail and hero sizes.
 - [ ] One icon family, optical alignment, sizes, states, labels, accessible names; no emoji UI icons; mixed sets eliminated.
 - [ ] Charts/diagrams answer a clear question, use accessible encodings, direct labels, meaningful colour, sources/time periods.
 - [ ] Generative visuals carry meaning, follow a grammar, are lightweight, have static fallbacks, respect reduced motion.
+- [ ] Sourced assets transformed and integrated (crop, grade, re-light, re-texture, composite, overlays) — not dumped raw; licences, restrictions, releases and attribution verified per item.
+- [ ] `design-notes/assets.md` ledger completed; required credits in `CREDITS.md` / site credits; provenance recorded even where credit is optional.
 - [ ] Images: modern formats, responsive srcset/picture, dimensions set, hero preloaded, lazy below fold, video compressed/muted/controllable.
+- [ ] 3D: glTF/GLB, compressed geometry/textures, size/triangle budget, poster/2D fallback, lazy-loaded, accessible description, reduced-motion/static variant.
 - [ ] Alt text meaningful/decorative handled; no essential text baked into images; captions written.
 - [ ] OG/social images, favicons/app icons, dark-mode assets, empty-state art planned.
 - [ ] No stock/AI clichés passed off as brand-specific evidence; AI-generated assets used honestly and checked for artefacts.
-- [ ] Asset library organised with masters, crops, licences, alt text, credits.
+- [ ] Asset library organised with masters, crops, licences, alt text, credits; unknown-provenance items removed.
 
 ---
 
@@ -243,4 +296,5 @@ Art direction includes how images ship. A 4MB hero PNG can undo a brilliant visu
 - AOI: [Editorial Illustration Basics](https://theaoi.com/inside-illustration/editorial-season/editorial-illustration-basics); [Paul Ikin: What makes editorial illustration work](http://www.paulikin.com/blog/what-makes-editorial-illustration-work); [Kontinentalist: editorial illustration process](https://kawan.kontinentalist.com/so-if-youve-been-following-kontinentalist-for-a-while-you-may-have-noticed-that-we-ve-been).
 - Brand illustration system practice: [Strynal: Building a brand illustration system](https://strynal.com/blog/brand-illustration-system); [Lurulabs: Brand illustration style](https://lurulabs.com/blog/brand-illustration-style).
 - Image performance & accessibility: web.dev [Optimize images](https://web.dev/learn/performance/image-optimization), [LCP](https://web.dev/articles/lcp); WCAG 2.2 [Non-text Content 1.1.1](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html), [Images of Text 1.4.5](https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html).
+- Steal Like an Artist: [Austin Kleon, *Steal Like an Artist*](https://austinkleon.com/steal/); [The Marginalian overview with the T. S. Eliot epigraph](https://www.themarginalian.org/2012/03/08/steal-like-an-artist-austin-kleon-book/); [Wikipedia summary](https://en.wikipedia.org/wiki/Steal_Like_an_Artist). Asset sources and licences: [`playbooks/source-and-remix-assets.md`](../playbooks/source-and-remix-assets.md) and [`references/source-ledger.md`](../references/source-ledger.md) §8.
 - Observed sites: [Sphere](https://www.getsphere.com/), [Osmo Supply](https://www.osmo.supply/), [Details.so](https://www.details.so/inspo), [Smooothy](https://smooothy.federic.ooo/), [MaxiBestOf](https://maxibestof.one/), [Dribbble](https://dribbble.com/).

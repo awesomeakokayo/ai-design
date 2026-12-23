@@ -25,8 +25,9 @@ Always read `AGENTS.md` first. Before writing production UI code, read the relev
 - Motion: `06-motion.md`.
 - Brand/identity: `07-branding.md`, `08-art-direction.md`.
 - Inspiration/research methods: `13-inspiration.md` and `references/source-ledger.md`.
+- Sourcing images, 3D, textures, icons, fonts or code: `playbooks/source-and-remix-assets.md`, `design/08-art-direction.md` §7, `references/source-ledger.md` §8.
 
-Also inspect the project's existing design system, tokens, components, conventions, README, and git history before inventing anything new. **Consistency with an existing good system outranks importing this manual's own visual style.** This manual teaches judgment; its homepage art direction is *one* example, not the required look.
+Also inspect the project's existing design system, tokens, components, conventions, README, and git history before inventing anything new — **including existing and licensed assets** (photos, 3D/CAD, icons, fonts, illustrations, code). **Consistency with an existing good system outranks importing this manual's own visual style.** This manual teaches judgment; its homepage art direction is *one* example, not the required look.
 
 ## 2. Before coding: brief, content, directions
 
@@ -34,8 +35,9 @@ Create a `design-notes/` folder in the project (or use the existing docs locatio
 
 1. **`00-brief.md`** — from `templates/creative-brief.md`: audience, job, promise, proof, personality, constraints, success metrics, trade-offs, assumptions (labelled; no invented research).
 2. **`01-content.md`** — real copy: proposition, headings, CTAs, section copy, labels/errors/empty/loading, proof (verified or `[verify]`), metadata. No lorem ipsum in anything reviewable.
-3. **`02-directions.md`** — for new/major work, three Direction Cards (`templates/direction-card.md`) differing on ≥4/7 axes, with composition sketches/descriptions and signature ideas; scores and chosen direction rationale. (For small fixes, skip and state why.)
-4. **`03-decisions.md`** — as you build: key decisions, token choices, deviations from existing system, open questions.
+3. **`assets.md`** — from `templates/asset-ledger.md`: asset audit (project/client assets + licensed sources considered) and a ledger row for every sourced image, 3D model, texture, icon, font, sound or code asset: source URL, creator, licence + URL, download date, required attribution, modifications, restrictions, status. Add `CREDITS.md` where attribution is required or good practice. If nothing is sourced, state the audit and why.
+4. **`02-directions.md`** — for new/major work, three Direction Cards (`templates/direction-card.md`) differing on ≥4/7 axes, with composition sketches/descriptions, material plans (sourced vs. bespoke) and signature ideas; scores and chosen direction rationale. (For small fixes, skip and state why.)
+5. **`03-decisions.md`** — as you build: key decisions, token choices, deviations from existing system, open questions.
 
 If you have browser access to reference/inspiration sites, gather 3–6 annotated references across domains; if not, use only what you've actually read and say so. Do not claim to have looked at things you haven't.
 
@@ -45,7 +47,8 @@ If you have browser access to reference/inspiration sites, gather 3–6 annotate
 - Define tokens first (colour roles incl. dark mode, type roles/scale, spacing, radii, borders, focus, motion durations/easings, z-index/containers). Reuse existing tokens when present; add only what the direction needs.
 - Build **vertical slices**: one complete primary journey/page end-to-end with real content, all states, responsive, accessible, performant. Then extend to other pages.
 - Build reusable components with state matrices and accessible semantics (button/link, labels, focus-visible, errors, loading, empty). Avoid hard-coded values inside components.
-- Bespoke visuals: diagrams/illustration/type treatments/SVG/icons/patterns that serve the concept. Do not fall back on stock/AI gloss, icon tiles, or random gradients unless genuinely chosen and available. Never use emoji as UI icons.
+- **Steal like an artist, then transform.** Audit and source real images, 3D models, textures, icons, fonts and code under usable licences before building weak placeholders; reserve bespoke work for the signature idea or where no suitable asset exists. Verify the exact item licence; never use Google/Pinterest images without provenance, never scrape sites that forbid it, never feed restricted assets into AI training, and never pass others' work off as yours. **Transform every download** (crop, grade, re-light, re-texture, composite, overlay, tokenise) so it belongs to the art direction; record it in `assets.md` and `CREDITS.md`. A raw download is raw material, not a finished design.
+- Bespoke visuals: diagrams/illustration/type treatments/SVG/icons/patterns/3D scenes that serve the signature concept. Do not fall back on generic stock clichés, AI gloss, raw downloads, icon tiles, or random gradients. Never use emoji as UI icons. For 3D: GLB/glTF + compression, budget, lazy-load, poster/2D fallback, accessible description, reduced-motion static state.
 - Motion: implement only with named intent and tokens; transforms/opacity; respect `prefers-reduced-motion`; no scroll jacking; no blocking preloader.
 - Copy: write with voice principles; concrete verbs, no buzzword clusters; error/empty/loading/success messages specific; real proof only.
 
@@ -63,6 +66,7 @@ Use a real browser (Playwright, Chrome/Chromium) and/or dev server with screensh
    - Motion: `prefers-reduced-motion: reduce` via emulation; no autoplay/looping distractive motion; no hidden content.
    - Performance: image dimensions/weights/formats; font loading; JS bundle; layout shift; long tasks.
    - Content: read headings/CTAs/errors aloud; check no placeholder/fake claims/broken grammar; OG/favicon/metadata.
+   - Assets & licences: every sourced asset has a ledger row and required credit is live; check transformations/visual coherence, image/3D weights and fallbacks, alt text/captions, no unknown-provenance or editorial-only assets in commercial use.
 4. **Fix the top 3–5 issues by root cause** (direction → content → hierarchy/type/colour → interaction → a11y/perf → polish). Re-render and compare before/after. Repeat until no P0/P1, and no rubric criterion <2 without a recorded plan.
 5. **Record** in `design-notes/`:
    - `04-critique.md` (or sections in decisions): before/after screenshots or paths, what was found, what changed, what remains, what wasn't verified.
@@ -70,9 +74,9 @@ Use a real browser (Playwright, Chrome/Chromium) and/or dev server with screensh
 
 ## 5. Hard rules (do not violate without explicit user approval and recorded rationale)
 
-- **No unexamined defaults**: default Inter-only, unmodified Tailwind/shadcn/indigo palette, gradient text, identical 3-card sections, fade-up wallpaper, icon tiles, emoji UI icons, stock/AI proof imagery, etc., are disallowed unless deliberately chosen for a stated reason.
+- **No unexamined defaults**: default Inter-only, unmodified Tailwind/shadcn/indigo palette, gradient text, identical 3-card sections, fade-up wallpaper, icon tiles, emoji UI icons, generic stock clichés or AI proof imagery, raw downloads, etc., are disallowed unless deliberately chosen for a stated reason.
 - **No fake content/research**: never invent testimonials, statistics, customer logos, study results, or user quotes. Label assumptions and `[verify]` facts.
-- **No copying**: do not reproduce another site's layout, illustrations, proprietary copy, logos, or distinctive trade dress. Extract principles, combine multiple domains, transform.
+- **Good theft only; no plagiarism**: borrow ideas from many sources and real assets under usable licences; study, credit, remix, transform and add value. Never reproduce one source's layout, illustrations, proprietary copy, logos, or trade dress; never pass others' work off as your own; never ship an asset with unknown provenance or a licence you have not read.
 - **Accessibility is a gate**: semantic HTML, labels, alt text, keyboard operability, visible focus, WCAG AA contrast, reduced motion, 320px reflow, target sizes, accessible forms/auth. Do not ship known P0/P1 a11y issues.
 - **Performance is a gate**: optimise hero/LCP image and fonts, avoid layout shift, keep JS intentional, respect budgets; no heavy libraries for simple effects.
 - **No fake verification**: only claim tests/renders/checks you actually performed. State limitations.
@@ -85,7 +89,7 @@ Use a real browser (Playwright, Chrome/Chromium) and/or dev server with screensh
 At the end, leave:
 
 - Working, tested implementation (dev server/build command documented).
-- `design-notes/` with brief, content, directions, decisions, critique, retrospective.
+- `design-notes/` with brief, content, asset ledger, directions, decisions, critique, retrospective; `CREDITS.md` if any third-party assets are used.
 - Tokens/components documented in the project's existing style (or a short `design-notes/design-system.md`).
 - A short summary to the user: what you built, the chosen direction and why, what you tested, what remains / needs user validation, and the biggest risk.
 

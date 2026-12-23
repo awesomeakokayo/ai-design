@@ -51,6 +51,7 @@ Critique fails when it becomes a taste contest ("I like blue" / "I hate serif").
 | **Reduced-motion test** | Motion accessibility. | OS reduced-motion on; check content visibility, essential feedback, no parallax/pinning. |
 | **Device/context shift** | Real-world rendering. | 320px phone, tablet, desktop, large screen, dark/light, bright-light/slow-network simulation, low-end CPU throttling. |
 | **Heuristic evaluation** | Usability gaps. | Walk key tasks against Nielsen's 10 heuristics; log location, issue, severity 0–4. |
+| **Asset & licence audit** | Whether borrowed material is legitimate, transformed and credited — or raw/unknown. | For each third-party-looking image/3D/texture/icon/font/code: bespoke, licensed + transformed, or unclear? Check ledger rows, credits, licence restrictions/releases, visual transformation, 3D budgets/fallbacks, image weight, alt text. Flag unlicensed/unknown-provenance/raw-dumped items as P0/P1. |
 | **Usability test** | Actual behaviour. | 5 users per round, realistic tasks, think-aloud; success/time/errors/verbatims; severity; fix causes. |
 | **Accessibility audit** | Conformance. | Automated axe/Lighthouse scan + the manual protocol in Chapter 05 §8. |
 | **Performance trace** | LCP/CLS/INP causes. | Lighthouse lab + field/RUM; performance profile for long tasks; image/font/JS audits. |
@@ -223,6 +224,7 @@ The site was designed, built, rendered in Chromium via Playwright, reviewed from
 - [ ] Description preceded judgment; screenshots at real sizes were actually examined.
 - [ ] Issues are ranked P0–P3, with root causes identified; priority is direction → content → composition → type → colour → interaction → a11y/perf → polish.
 - [ ] Evidence exists: 5-second test/first-click, squint, logo-swap, content stress, keyboard, zoom, reduced motion, contrast/CVD, Lighthouse/INP/CLS, screen reader smoke test, real-device check.
+- [ ] Asset & licence audit run: every sourced asset licensed, logged, transformed and credited; 3D budgets/fallbacks verified; no unknown-provenance, raw-dumped or editorial-only-in-commercial assets.
 - [ ] Rubric scores recorded with evidence; no critical failures hidden by a good average.
 - [ ] Self-critique does not accept "clean" as evidence; screenshots are looked at; results are re-checked after fixes.
 - [ ] Strengths are named and preserved, not destroyed in a rewrite spiral.

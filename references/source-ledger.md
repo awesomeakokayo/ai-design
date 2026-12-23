@@ -148,3 +148,50 @@ These self-published studies use different samples, crawls, and scoring. They di
 - **Motion physics / emerging standards:** View Transitions, scroll-driven animations, and motion-physics tokens are evolving; check current support and test with fallbacks.
 - **Legal/IP:** trademark, copyright, licensing, privacy, and accessibility law vary by jurisdiction; involve qualified professionals.
 - **Paid libraries:** Details.so Pro, Osmo Vault, Annnimate components, MaxiBestOf boards were not accessed; their public pages were assessed only. If the user has subscriptions, a future revision can add deeper pattern notes (without copying proprietary assets).
+
+## 8. Asset sourcing & remixing (added 23 December 2026)
+
+These sources support `playbooks/source-and-remix-assets.md`, `templates/asset-ledger.md`, `design/08-art-direction.md` §7, `design/11-divergence.md` §8, `AGENTS.md` #6, and learning-log Assumption 12. Licences were read on official pages on 23 Dec 2026; **item-level terms and catalogues change — verify at download time**. This is research, not legal advice.
+
+### 8.1 Steal Like an Artist & remix culture
+
+| Source | Type | What it informed | Caveats |
+| --- | --- | --- | --- |
+| [Austin Kleon — *Steal Like an Artist*](https://austinkleon.com/steal/) (Workman, 2012) | [OFF]/[BOOK] | The ten principles; "nothing is original"; study/credit/remix/mash-up/transform vs. plagiarise/skim/rip off; copying to understand, then emulation beyond imitation. | Read via official book page, poster summaries, and secondary summaries; not a full-text reading. Kleon's "steal" is explicitly **not** plagiarism. |
+| [Wikipedia — *Steal Like an Artist*](https://en.wikipedia.org/wiki/Steal_Like_an_Artist) | [PRAC]/encyclopedic | Chapter-by-chapter summary: study, credit, remix, mash up, transform; "nothing is completely original"; "you don't have to look like your heroes, you want to see like your heroes." | Community-edited secondary summary. |
+| [Maria Popova — Austin Kleon on 10 Things Every Creative Person Should Remember](https://www.themarginalian.org/2012/03/08/steal-like-an-artist-austin-kleon-book/), *The Marginalian* | [PRAC] | T. S. Eliot epigraph ("Immature poets imitate; mature poets steal…"); "you are a mashup of what you let into your life"; surrounding influences and context. | Secondary essay with book excerpts; useful synthesis. |
+
+### 8.2 Image, photography & open-access sources
+
+| Source | Licence observed (23 Dec 2026) | Used for | Notes / caveats |
+| --- | --- | --- | --- |
+| [Pexels License](https://www.pexels.com/license/) | Free use + modification; attribution not required; no selling unaltered copies; no offensive use of identifiable people; no implied endorsement; no redistribution on stock platforms; no trademark/business-mark use. | Source list for photos/video; licence table. | Verified directly on Pexels license page. |
+| [Pixabay Content License Summary](https://pixabay.com/service/license-summary/) | Free, no attribution required, modification allowed; prohibited: standalone resale/distribution, commercial use of recognisable trademarks/logos, misleading/immoral use, trademark use. | Source list for photos, video, illustration, audio, 3D. | Summary page notes full binding terms; item-level third-party rights remain. |
+| [Unsplash License](https://unsplash.com/license) | Free commercial/non-commercial use, no permission/attribution required; no selling unmodified copies or compiling a competing service; people/trademarks not automatically cleared. | Source list for editorial-feeling photography. | Official page returned 401 to automated fetch during research; terms stated from widely known current licence and should be re-checked in a browser before relying on them. |
+| [Openverse](https://openverse.org/) | 800M+ works, all CC-licensed or public domain; **mixed item licences** (CC0, CC BY, CC BY-SA, etc.). | Aggregator source; filter-by-licence advice; CC attribution/ShareAlike caveats. | Verified homepage; must check each item licence. |
+| [Wikimedia Commons — Licensing](https://commons.wikimedia.org/wiki/Commons:Licensing) | Free content only: CC0, CC BY, CC BY-SA, public domain, free software licences; no fair-use-only, no NC-only. | Source for historical/cultural/scientific imagery; item-level licence/attribution/ShareAlike warnings. | Policy page verified; personality/trademark/property rights can still restrict use. |
+| [Art Institute of Chicago — Open Access](https://www.artic.edu/open-access) | 50,000+ images under CC0 plus site terms. | Museum-quality CC0 imagery source. | Page verified; check the individual artwork status. |
+| [The Met — Open Access](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access) | Open-access images of public-domain works under CC0; item status varies. | Art, artefact, textile and pattern source. | Official page returned 429 during research; verify item-level status on the Met page before use. |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | Open-access items under CC0; item metadata indicates status. | Scientific, natural-history, cultural and design collections. | Official page blocked automated fetch during research; verify item-level status. |
+| [NASA — Images and Media Usage Guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) | NASA content generally not subject to US copyright; use per guidelines; NASA insignia/logotype protected; no implied endorsement; identifiable people/third-party material may require clearance; no NFT/merchandising use without approval. | Space/science/engineering source with strong caveats. | Verified official page; note the detailed 2026 AI/SI clauses. |
+
+### 8.3 3D models, textures, HDRIs
+
+| Source | Licence observed (23 Dec 2026) | Used for | Notes / caveats |
+| --- | --- | --- | --- |
+| [Poly Haven License](https://polyhaven.com/license) | **CC0** for all HDRIs, textures, 3D models; commercial use, no attribution required, redistribution allowed. | First-stop 3D/HDRI/texture source; image-based lighting advice; CC0 example. | Site ToS forbids scraping/data-mining; logos/preview renders not CC0. |
+| [ambientCG License](https://ambientcg.com/license) | **CC0 1.0** for downloadable assets and material preview renders. | PBR materials/textures source. | Attribution appreciated, not required; verify asset files. |
+| [Kenney Support FAQ](https://kenney.nl/support) | **CC0 / public domain** for game assets on asset pages; commercial use allowed; no attribution required. | Game/3D/2D/UI prototype assets source. | Don't use the Kenney logo separately; transform the accessible/game-like style. |
+| [Poly Pizza](https://poly.pizza/) and [Terms](https://poly.pizza/docs/tos) | Low-poly model library; per-model Creative Commons licence at download (commonly CC0/CC BY — verify each). | Low-poly scene/prop source; no-scraping/no-AI-training terms. | ToS forbids scraping, automated extraction, and AI training without written permission. |
+| [Sketchfab License Agreement](https://sketchfab.com/licenses) | Mixed: free CC models; paid **standard** or **editorial** licences. Editorial = no commercial/promotional use; no standalone file redistribution; no logo/trademark use; no false claim of creation; may need releases. | Marketplace source; editorial vs standard licence warning. | Verified licence page; per-model licence controls; Sketchfab is not the licensor. |
+| [NASA 3D Resources](https://nasa3d.arc.nasa.gov/models) | NASA-produced models generally reusable under NASA media guidelines; item-level credit/licence varies. | Spacecraft, terrain, scientific model source. | No NASA insignia/endorsement implications; check each model. |
+
+### 8.4 Illustrations, icons, fonts, code, audio
+
+| Source | Licence observed (23 Dec 2026) | Used for | Notes / caveats |
+| --- | --- | --- | --- |
+| [unDraw License](https://undraw.co/license) | Free commercial/personal use, modification allowed, no attribution; **prohibits** replicating unDraw, redistributing packs, and any use for AI/ML training or automated processing. | Illustration source; no-AI-training example. | Verified full licence page; logos inside illustrations remain trademarks. |
+| Lucide, Phosphor, Heroicons, Material Symbols (official sites) | Permissive open-source licences (Lucide ISC; Phosphor MIT; Heroicons MIT; Material Symbols Apache 2.0 per their repositories/docs). | UI icon families. | Keep notices; customise to avoid library defaults/mixing families. |
+| [Google Fonts](https://fonts.google.com/), [Fontshare](https://www.fontshare.com/) | Open-source/free licences vary by family (OFL/Apache/free commercial); self-host and record. | Typeface sourcing (extends Chapter 02). | Check each family and licence for embedding/logo use. |
+| shadcn/ui, Radix UI, Tailwind CSS, Three.js, React Three Fiber, Motion | Permissive open-source licences (MIT/ISC/Apache) per their repositories. | Code/primitive sourcing; 3D/motion implementation. | Keep notices; verify current licences/terms; never ship untouched defaults. |
+| Freesound / Pixabay Audio | Freesound: mixed CC0 / CC BY / CC BY-NC per sound; Pixabay: Content Licence. | Audio sourcing. | NC sounds break commercial use; check releases/attribution; never autoplay. |

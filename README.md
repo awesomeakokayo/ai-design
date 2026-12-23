@@ -21,16 +21,16 @@ It is not a list of banned trends, a UI kit, or a house style. It is a field man
 | Path | What it gives you |
 | --- | --- |
 | [`AGENTS.md`](AGENTS.md) | **Start here (machine-facing).** The canonical operating contract for any AI agent touching user-facing design: read-first rule, 12 non-negotiables, process, quality bar, task reading paths, truthfulness. Auto-loaded by Codex, Cursor, Claude Code and other agent harnesses. |
-| [`design/`](design/00-orientation.md) | **The manual — 15 chapters, ~60,000+ words.** Orientation; foundations & composition; typography; colour; research & content; interface & interaction; motion; brand & identity; art direction & imagery; systems & tokens; web craft; anti-generic divergence; critique & iteration; the ten inspiration sources; glossary. |
-| [`playbooks/`](playbooks/README.md) | **7 step-by-step procedures:** new project, landing page, product UI, brand identity, redesign, design review/self-critique, and the coding-agent workflow. |
-| [`templates/`](templates/README.md) | **10 working templates:** creative brief, brand strategy canvas, content model, reference analysis, direction card, page spec, decision log, critique scorecard, accessibility audit, retrospective. |
-| [`references/`](references/source-ledger.md) | **Source ledger** (evidence-labelled annotated bibliography) and the **[learning log](references/learning-log.md)** (11 assumptions the research changed, plus what remains uncertain). |
+| [`design/`](design/00-orientation.md) | **The manual — 15 chapters, ~68,900 words.** Orientation; foundations & composition; typography; colour; research & content; interface & interaction; motion; brand & identity; art direction & imagery; systems & tokens; web craft; anti-generic divergence; critique & iteration; the ten inspiration sources; glossary. |
+| [`playbooks/`](playbooks/README.md) | **8 step-by-step procedures:** new project, landing page, product UI, brand identity, redesign, design review/self-critique, coding-agent workflow, and **[Source & Remix Assets](playbooks/source-and-remix-assets.md)** (a verified directory of image, 3D, texture, icon, font and code sources + licence-led workflow). |
+| [`templates/`](templates/README.md) | **11 working templates:** creative brief, brand strategy canvas, content model, reference analysis, direction card, page spec, decision log, critique scorecard, accessibility audit, retrospective, and **asset ledger & credits**. |
+| [`references/`](references/source-ledger.md) | **Source ledger** (evidence-labelled annotated bibliography) and the **[learning log](references/learning-log.md)** (12 assumptions the research changed, plus what remains uncertain). |
 | [`site/`](site/index.html) | Built static field manual website: responsive, dark mode, search (`⌘K`), reading progress, live "One brief, three hands" art-direction specimen. |
 | [`site-src/`](site-src/) + [`scripts/`](scripts/) | Editable site source, self-hosted subset fonts, dependency-free Node build/check/serve scripts. |
 | [`CLAUDE.md`](CLAUDE.md) / [`GEMINI.md`](GEMINI.md) | Small entry pointers to `AGENTS.md` for those harnesses. |
 | `.cursor/rules/` and `.cursor/skills/` | Cursor always-on rule and a concise `atelier` Agent Skill. |
 
-**In numbers:** 15 chapters · 7 playbooks · 10 templates · 1 operating contract · 37 rendered documents · 500+ searchable sections · ~65,500 words of chapters plus playbooks/templates/sources (~83,000 total source words) · 10 inspiration platforms observed and analysed · 100+ linked sources and standards.
+**In numbers:** 15 chapters · 8 playbooks · 11 templates · 1 operating contract · 39 rendered documents · 560 searchable sections · ~68,900 words of chapters plus playbooks/templates/sources (~94,000 total source words) · 10 inspiration platforms observed and analysed · 200+ linked sources, standards and asset libraries.
 
 ---
 
@@ -46,12 +46,21 @@ Undirected generation returns the most probable answer. Anthropic calls this **d
 Atelier's answer is not a longer ban list (which only produces a new uniform):
 
 - **Diverge, then commit.** Three genuinely different directions for the same real content, differing on at least 4 of 7 axes (composition, typography, colour, material, density/pace, motion, voice). Choose against the brief, then execute one fully.
+- **Steal like an artist, then transform.** Do not rebuild everything from scratch. Audit and source real images, 3D models, textures, HDRIs, icons, illustrations, fonts, data and code under usable licences; study, credit, remix, combine and add value. This is what humans do. A raw download is raw material, not a finished design: crop, grade, re-light, re-texture, composite and integrate it. Reserve bespoke creation for the signature idea — never as a fallback for laziness or lack of research. Never plagiarise, clone one source, ship unknown-provenance files, or pass others' work off as your own.
 - **Make every decision traceable.** Position → promise → personality → identity cues → tokens → components → copy → motion. If you can't explain "X rather than Y because Z", it's a default.
 - **Craft is evidence.** Real content, real states, real accessibility, real performance, and real screenshots at 1440/768/390/320. "Looks clean" is not evidence.
 - **Critique is the engine.** Describe → evaluate against the brief → find the root cause → fix the biggest issue → re-render and compare.
 - **Taste is judgment, not preference.** It is trained by exposure, frameworks, practice, and honest feedback — not by harder opinions.
 
 The homepage runs this live: **"One brief, three hands"** renders the same fictional home-energy service (Ridge) in three coherent worlds — *Ledger* (trusted editorial utility), *Signal* (technical home instrument), and *Canopy* (warm neighbour). Same words, same promise; three different decisions. None is neutral.
+
+### Borrowing like an artist (update, 23 December 2026)
+
+The anti-generic principle is not "invent every pixel yourself." Austin Kleon's **[*Steal Like an Artist*](https://austinkleon.com/steal/)** makes the better distinction: nothing is original, all creative work builds on what came before, and **good theft** — honour, study, steal from many, credit, transform, remix, mash up — is how culture progresses. **Bad theft** — degrade, skim, steal from one, plagiarise, imitate, rip off — is what we refuse.
+
+So Atelier now teaches agents to **audit before inventing**: source real, licensed photos, 3D models, HDRIs, textures, icons, fonts and code from reputable places (Pexels, Pixabay, Unsplash, Openverse, Wikimedia Commons, Art Institute of Chicago Open Access, Poly Haven, ambientCG, Kenney, Poly Pizza, Sketchfab, unDraw, NASA and others — see the verified directory and licence notes in [`playbooks/source-and-remix-assets.md`](playbooks/source-and-remix-assets.md)), verify the exact licence and releases, **record it in an asset ledger**, and transform it through art direction. Bespoke work goes where the signature idea lives — the brand mark, the hero concept, the key illustration — not into reinventing commodity raw material poorly.
+
+This update is encoded in `AGENTS.md` #6, `design/00-orientation.md` (Six laws + learning-log Assumption 12), `design/08-art-direction.md` §7, `design/10-web-craft.md` §5 (3D delivery budgets), `design/11-divergence.md` §8, `templates/asset-ledger.md`, all relevant playbooks, the glossary, the site, and the source ledger §8.
 
 ---
 
@@ -96,7 +105,7 @@ If your agent supports Agent Skills (Cursor/Codex), copy `.atelier/.cursor/skill
 
 A good first prompt:
 
-> Read `AGENTS.md` and the relevant chapters in `.atelier/design/`. Before writing any UI, create `design-notes/00-brief.md`, `01-content.md`, and three genuinely different Direction Cards (differing on at least 4 of the 7 axes). Score them against the brief, choose one, and explain the trade-off. Then build only that direction with tokens, real copy, every state, accessibility, and responsive behaviour. Render it at 1440/768/390/320, critique it, fix P0/P1, and record what you changed. Do not use unexamined defaults or fake content.
+> Read `AGENTS.md` and the relevant chapters in `.atelier/design/`. Before writing any UI, create `design-notes/00-brief.md`, `01-content.md`, and three genuinely different Direction Cards (differing on at least 4 of the 7 axes). Run an asset audit first: what real photos, 3D models, textures, icons, fonts or code can we source under usable licences and transform, and what must be bespoke for the signature idea? Log sources, licences and credits. Score the directions against the brief, choose one, and explain the trade-off. Then build only that direction with tokens, real copy, transformed real assets, every state, accessibility, and responsive behaviour. Render it at 1440/768/390/320, critique it, fix P0/P1, and record what you changed. Do not use unexamined defaults, unknown-licence assets, or fake content.
 
 ### Option B — fork this repo as your design workspace
 
@@ -106,7 +115,8 @@ Put project work in a new folder/branch, add `design-notes/` from the templates,
 
 | Task | Read first | Playbook |
 | --- | --- | --- |
-| New site / landing page | `01, 02, 03, 11, 12` + `05, 06, 07, 10` for depth | [`playbook-landing-page.md`](playbooks/landing-page.md) |
+| New site / landing page | `01, 02, 03, 08, 11, 12` + `05, 06, 07, 10` for depth | [`playbook-landing-page.md`](playbooks/landing-page.md) |
+| Sourcing images, 3D, textures, icons, code | `08 §7`, `11 §8`, `10 §5` | [`source-and-remix-assets.md`](playbooks/source-and-remix-assets.md) |
 | Product UI / app flows | `04, 05, 06, 09, 10, 11, 12` | [`playbook-product-ui.md`](playbooks/product-ui.md) |
 | Brand / identity | `07, 08, 11, 12` + `01, 02, 03` | [`playbook-brand-identity.md`](playbooks/brand-identity.md) |
 | Redesign | `12, 07, 11, 10` | [`playbook-redesign.md`](playbooks/redesign.md) |
@@ -130,8 +140,8 @@ npm run check      # static checks: broken internal links, missing anchors, dupl
 For the full experience (including `⌘K` search, which fetches a JSON index), run `npm run serve`. The static pages and navigation links also work when opening `site/index.html` directly. The site includes:
 
 - Editorial home with live three-direction specimen (pure CSS radio switching — works without JS).
-- 37 cross-linked documents with sidebar, "On this page" TOC, reading progress, prev/next, mobile contents drawer.
-- Instant client-side search (`⌘K` / `Ctrl+K` / `/`) over 500+ sections; arrow navigation and Enter to open.
+- 39 cross-linked documents with sidebar, "On this page" TOC, reading progress, prev/next, mobile contents drawer.
+- Instant client-side search (`⌘K` / `Ctrl+K` / `/`) over 560 sections; arrow navigation and Enter to open.
 - Light/dark themes with persisted preference; respects `prefers-color-scheme` by default.
 - Self-hosted, subsetted variable fonts; no third-party requests at runtime.
 - Progressive enhancement: content and both switching read fully without JavaScript; JS-only controls hide themselves; reduced-motion, no-JS, 320px, 200% text zoom, text-spacing override, keyboard/focus, and print styles are covered.
@@ -146,11 +156,11 @@ The repo includes an opt-in workflow template at [`docs/github-pages-workflow.ym
 
 ## Quality evidence (this repository's own site)
 
-Built and verified in Chromium via Playwright on 22 December 2026 — see the full record in [Chapter 12 §8](design/12-critique.md#8-iteration-log-building-this-manual).
+Built and verified in Chromium via Playwright on 22 December 2026; updated and re-verified on 23 December 2026 after the "steal like an artist" principle. See the full site-build record in [Chapter 12 §8](design/12-critique.md#8-iteration-log-building-this-manual).
 
-- **axe-core** (WCAG 2.0/2.1/2.2 A/AA + best practice): **0 violations** across 14 scanned states — home with each direction visible, dark home, six documents, dark document, mobile home, mobile document.
+- **axe-core** (WCAG 2.0/2.1/2.2 A/AA + best practice): **0 violations** across home with each direction visible, dark home, documents (including the source-remix playbook and asset ledger), dark document, mobile home and mobile document. *(Accessibility run repeated 23 Dec 2026 after the "steal like an artist" update.)*
 - **Interaction suite:** **19/19** checks — skip link, keyboard focus ring, arrow-key radio switching, search open/filter/Escape/Enter-to-result, TOC active + navigation, copy-code, theme persistence, reduced motion, no-JS, text spacing, focus-visible, zero console errors.
-- **Static check:** 39 HTML files, 3,760 local references; no broken internal links/anchors, duplicate IDs, missing titles/h1/lang.
+- **Static check:** 41 HTML files, 4,138 local references; no broken internal links/anchors, duplicate IDs, missing titles/h1/lang.
 - **Responsive:** document width equals viewport at 1440, 390 and 320; wide tables/code scroll inside labelled focusable regions; no page-level horizontal overflow.
 - **Visual review:** screenshots at 1440, 390, 320 across home sections, all three specimen panels, docs desktop/mobile, dark mode, search, and titles. Fixed issues found: external font render dependency, TOC selector bug, TOC scroll-spy bug, mobile title leading collisions, search Escape handling, duplicated snippets, skip-link visibility, 23 accessibility violations (reduced shortcut contrast, nested landmark asides, non-unique table region labels), and inert no-JS controls. All were fixed and re-tested.
 - **Not yet done / honest limits:** no real-user usability study of the manual; no screen-reader session with NVDA/VoiceOver yet (keyboard + axe done); Newsreader subset files are heavy (~157KB) for one panel; search ranking is lexical, not semantic. These are logged, not hidden.
@@ -169,7 +179,7 @@ package.json               # build/serve/check scripts (no dependencies)
   rules/design-atelier.mdc
   skills/atelier/SKILL.md
 design/
-  00-orientation.md        # design as a decision system; senior capabilities; five laws
+  00-orientation.md        # design as a decision system; senior capabilities; six laws incl. steal like an artist
   01-foundations.md        # perception, hierarchy, grid, proportion, balance, rhythm, composition
   02-typography.md         # anatomy, selection, pairing, scale, metrics, display craft, loading
   03-color.md              # relativity, OKLCH, palette roles, WCAG/APCA, CVD, dark mode, data viz
@@ -177,16 +187,16 @@ design/
   05-interface.md          # HIG/Material/web conventions, heuristics, flows, components, states, WCAG 2.2 AA
   06-motion.md             # purposes, durations/easings, choreography, page/scroll, reduced motion, performance
   07-branding.md           # positioning, Kapferer/Aaker, personality, voice, identity systems, guidelines, rebrands
-  08-art-direction.md      # photo briefs, illustration systems, icons, diagrams/data viz, generative visuals
+  08-art-direction.md      # photo briefs, illustration systems, icons, diagrams/data viz, §7 source/curate/transform (3D, images, assets)
   09-systems-tokens.md     # token tiers/DTCG, naming, themes, components, docs, governance
-  10-web-craft.md          # semantic HTML, CSS architecture, container queries, CWV, QA matrix, code patterns
-  11-divergence.md         # Default Audit, 7 axes, Three-Direction Engine, Ridge example, signature ideas, prompts
+  10-web-craft.md          # semantic HTML, CSS architecture, container queries, CWV, 3D delivery budgets, QA matrix, code patterns
+  11-divergence.md         # Default Audit, 7 axes, Three-Direction Engine, Ridge example, signature ideas, good theft / sourcing, prompts
   12-critique.md           # critique protocol, instruments, rubrics, diagnostics, agent self-critique, iteration log
   13-inspiration.md        # the ten sources in depth; reference workflow; 90-minute research sprint
   14-glossary.md           # working vocabulary
-playbooks/                 # README + 7 procedures
-templates/                 # README + 10 templates
-references/                # source-ledger.md, learning-log.md
+playbooks/                 # README + 8 procedures (including source-and-remix-assets.md)
+templates/                 # README + 11 templates (including asset-ledger.md)
+references/                # source-ledger.md (incl. §8 asset licences), learning-log.md (12 assumptions)
 docs/
   preview/                 # screenshots used in this README (hero + three directions)
   github-pages-workflow.yml # opt-in Actions workflow for GitHub Pages deployment

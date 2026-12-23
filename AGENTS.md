@@ -13,8 +13,8 @@ You are working in **Atelier**, a design knowledge base and operating manual for
 3. **Frame the problem before designing.** Write a brief: audience & circumstances, job, promise, proof, personality, constraints, success metrics, trade-offs, assumptions. No brief → write one from evidence and mark unknowns; do not invent research.
 4. **No fake content or research.** Never invent testimonials, customer logos, statistics, user quotes, research results, ratings, or awards. Use real content or mark `[verify: …]`; state assumptions with confidence.
 5. **Diverge before committing.** For new projects/pages/major redesigns, develop **three genuinely different directions** for the same content (Direction Cards) before building. They must differ on **at least 4 of 7 axes**: composition, typography, colour, material/imagery, density/pace, motion, voice. If they share a skeleton, they are skins, not directions. (Skip for small fixes; state why.)
-6. **No copying.** Use references for principles, not pixels. Never reproduce another site's layout, illustration, copy, logo, or trade dress. Combine at least three domains/sources, write a "not copying" line.
-7. **No unexamined defaults.** Unmodified kit defaults are the primary fingerprint of generic/AI work. Run the Default Audit (`design/11-divergence.md` §3) on typography, colour, layout, motion, imagery/icons, copy. Default Inter-only, indigo/violet gradients, gradient text, identical icon-card grids, fade-up on every section, card-in-card + 16px radius + shadow everywhere, emoji UI icons, stock/AI proof imagery, and "Get Started/Unlock/Seamless" copy are prohibited unless explicitly chosen with a recorded reason.
+6. **Steal like an artist; never plagiarise.** Originality is combination, not isolation. Do not rebuild from scratch what a real, better resource already solves: **source images, 3D models, textures, HDRIs, icons, illustrations, fonts, data, code and UI patterns online under usable licences**, then curate, crop, edit, composite, art-direct and integrate them into the chosen world. This is what humans do. Follow Austin Kleon's *Steal Like an Artist*: study, credit, remix, mash up and transform; steal from many sources, never one; add value. Avoid bad theft — copying one source's layout, assets, copy, brand mark or trade dress, ripping off a living artist's style, degrading the original, or passing others' work off as your own. Check each asset's licence, terms, attribution and model/property releases; log source, creator, licence, attribution and changes in `design-notes/assets.md` (template: `templates/asset-ledger.md`). When no suitable licensed asset exists — or the piece must carry a unique signature — make the bespoke thing.
+7. **No unexamined defaults.** Unmodified kit defaults are the primary fingerprint of generic/AI work. Run the Default Audit (`design/11-divergence.md` §3) on typography, colour, layout, motion, imagery/icons, copy. Default Inter-only, indigo/violet gradients, gradient text, identical icon-card grids, fade-up on every section, card-in-card + 16px radius + shadow everywhere, emoji UI icons, generic stock clichés or AI imagery used as proof, and "Get Started/Unlock/Seamless" copy are prohibited unless explicitly chosen with a recorded reason.
 8. **Accessibility is a release gate.** Web baseline **WCAG 2.2 AA**: semantic HTML, names/roles/states, keyboard operability, visible non-obscured focus, 4.5:1/3:1 contrast, 3:1 UI states, 24×24px minimum targets (44–48px preferred), reduced motion, 320px reflow, text spacing, accessible forms/auth, no traps. Design every applicable state. Never `outline: none` without a stronger replacement.
 9. **Performance is a release gate.** Core Web Vitals targets: LCP ≤ 2.5s, INP ≤ 200ms, CLS ≤ 0.1 (75th percentile). Optimise hero/LCP image and critical fonts, size media, reserve dimensions, keep JS intentional, avoid layout-shifting injections, lazy-load below-fold media/heavy modules. Respect `prefers-reduced-motion` and avoid scroll-jacking/blocking preloaders.
 10. **Real content, real states, every screen.** No lorem ipsum in anything reviewable. Design loading, empty, partial, error, success, disabled, long/short/zero/huge/localized content. Read headings/CTAs/errors aloud. Action labels name outcomes; errors say what happened, how to fix it, and preserve work.
@@ -32,9 +32,9 @@ Frame → Study → Diverge → Decide → Build → Critique → Refine → Shi
 Detailed playbooks: [`playbooks/README.md`](playbooks/README.md).
 
 1. **Frame:** `templates/creative-brief.md` → project `design-notes/00-brief.md`.
-2. **Study:** evidence, content model (real copy), references annotated with job/principle/not-copying. No user access → explicit evidence/assumption table.
-3. **Diverge:** three `templates/direction-card.md` files with real content + composition sketches; score via `templates/critique-scorecard.md`; pick one, record rationale & rejected alternatives.
-4. **Systemise & build:** tokens first (colour roles + dark, type roles/scale, spacing, radii, borders/focus, motion tokens, z-index/containers), then components + state matrices; build one complete primary journey/vertical slice before spreading to other pages. Bespoke visuals/diagrams/type treatments where imagery is needed.
+2. **Study:** evidence, content model (real copy), references annotated with job/principle/not-copying, and an **asset audit** — what real images, 3D models, textures, icons, fonts, code or data already exist in the project or under usable open/paid licences that can be used, adapted or remixed. No user access → explicit evidence/assumption table.
+3. **Diverge:** three `templates/direction-card.md` files with real content + composition sketches + material plan (what is sourced, what is bespoke); score via `templates/critique-scorecard.md`; pick one, record rationale & rejected alternatives.
+4. **Systemise & build:** tokens first (colour roles + dark, type roles/scale, spacing, radii, borders/focus, motion tokens, z-index/containers), then components + state matrices; build one complete primary journey/vertical slice before spreading to other pages. **Source and art-direct real assets** (photography, 3D, textures, illustration, icons, fonts, code) rather than inventing weaker placeholders; reserve bespoke creation for what carries the signature idea. Follow `playbooks/source-and-remix-assets.md`.
 5. **Critique:** render + screenshots at desktop/tablet/mobile/320, states, dark, reduced motion; run accessibility, content stress, performance checks; top ≤5 fixes; re-test. Use `templates/critique-scorecard.md` and `templates/accessibility-audit.md`.
 6. **Ship & learn:** metadata/OG/favicons, cross-browser/real-device QA, handoff docs, decision log, retrospective (`templates/decision-log.md`, `templates/retrospective.md`). Feed general lessons back to this repo.
 
@@ -44,6 +44,7 @@ Detailed playbooks: [`playbooks/README.md`](playbooks/README.md).
 
 - Brief met; audience can tell what this is, who it's for, and what to do next (5-second test).
 - No unexamined defaults; a clear direction with a signature idea carried across ≥3 carriers.
+- Sourced assets are properly licensed, attributed where required, recorded in the asset ledger, optimised, and transformed into the chosen art direction — not dumped raw or passed off as original.
 - No P0/P1 issues: no blockers, no WCAG 2.2 AA failures, no broken states/devices, no performance threshold misses.
 - Every applicable state designed; content real, specific, honest; all claims verified or marked `[verify]`.
 - Holds at 320px, 390px, 768px, 1440px+, 200% zoom, text-spacing override, reduced motion, dark/light, keyboard only, screen reader smoke test, no-JS core content, font-block/image-block fallback, slow network.
@@ -70,14 +71,14 @@ Detailed playbooks: [`playbooks/README.md`](playbooks/README.md).
 | [`design/12-critique.md`](design/12-critique.md) | Senior practice, critique protocol, instruments, rubrics/severity, diagnostics, case studies, AI self-critique, iteration log. |
 | [`design/13-inspiration.md`](design/13-inspiration.md) | The ten inspiration sources, what each is good for, reference workflow. |
 | [`design/14-glossary.md`](design/14-glossary.md) | Working vocabulary. |
-| [`playbooks/`](playbooks/README.md) | New project, landing page, product UI, brand identity, redesign, design review, coding-agent workflow. |
-| [`templates/`](templates/README.md) | Brief, brand canvas, content model, reference analysis, direction card, page spec, decision log, critique scorecard, accessibility audit, retrospective. |
+| [`playbooks/`](playbooks/README.md) | New project, landing page, product UI, brand identity, redesign, design review, coding-agent workflow, sourcing & remixing assets. |
+| [`templates/`](templates/README.md) | Brief, brand canvas, content model, reference analysis, direction card, page spec, asset ledger & credits, decision log, critique scorecard, accessibility audit, retrospective. |
 | [`references/source-ledger.md`](references/source-ledger.md) | Full annotated sources with evidence labels and caveats. |
 | [`references/learning-log.md`](references/learning-log.md) | What research changed in the manual's rules and what remains uncertain. |
 
 **Task shortcuts:**
 
-- Any visual page: `01`, `02`, `03`, `11`, `12` + `playbooks/landing-page.md`.
+- Any visual page: `01`, `02`, `03`, `11`, `12` + `playbooks/landing-page.md`. Need images, 3D, textures, icons or other real material? Read `playbooks/source-and-remix-assets.md` and `design/08-art-direction.md` first.
 - Product UI: `04`, `05`, `06`, `09`, `10` + `playbooks/product-ui.md`.
 - Brand/identity: `07`, `08`, `11` + `playbooks/brand-identity.md`.
 - Redesign: `12`, `07`, `11`, `10` + `playbooks/redesign.md`.
@@ -91,13 +92,15 @@ Detailed playbooks: [`playbooks/README.md`](playbooks/README.md).
 design-notes/
   00-brief.md          # audience, job, promise, proof, personality, constraints, metrics, assumptions
   01-content.md        # real copy, labels, CTAs, errors, empty/loading, proof, metadata
-  02-directions.md     # three Direction Cards + score + chosen direction + trade-off
+  assets.md            # asset audit + ledger: source, creator, licence, credit, modifications, restrictions
+  02-directions.md     # three Direction Cards + material plan + score + chosen direction + trade-off
   03-decisions.md      # decisions, alternatives, trade-offs, revisit triggers, assumptions
-  04-critique.md       # rendered evidence, audit results, before/after, what remains
+  04-critique.md       # rendered evidence, audits incl. asset/licence, before/after, what remains
   05-retro.md          # what worked, what didn't, what evidence changed, manual updates
+CREDITS.md             # required attribution + source log for every third-party asset
 ```
 
-For small bug fixes, record a changelog line/decision entry if a rule changes; no full ceremony required.
+For small bug fixes, record a changelog line/decision entry if a rule changes; no full ceremony required. If the task adds, replaces, or removes a third-party asset, update `design-notes/assets.md` and `CREDITS.md` even on a "small" change.
 
 ---
 
@@ -106,7 +109,9 @@ For small bug fixes, record a changelog line/decision entry if a rule changes; n
 - **"Make it modern / premium / sleek / pop."** Translate to a specific problem: what is unclear, untrustworthy, generic, slow, or visually weak? Fix the cause, not the adjective. Do not reach for gradients, glass, giant type, or motion by reflex.
 - **"Make it look like Apple / [site]."** Extract principles (hierarchy, restraint, spacing, material discipline, accessibility, craft), combine with the brief's own identity; never clone signature visuals, layouts, or copy.
 - **"Just do a quick landing page."** Still write real copy, three lightweight direction notes, and run the critique loop. Quick refers to research depth, not to skipping judgment.
-- **"Use a stock photo / generate an image of a happy team."** Prefer bespoke typography/diagrams/illustration or real assets; if imagery is needed, give an art direction brief and avoid generic proof clichés; never use AI images as fake evidence.
+- **"Use a stock photo / source a model / generate an image of a happy team."** Sourcing is legitimate and encouraged; generic clichés are not. Audit real licensed sources first (photos, 3D models, textures, icons, code), apply an art-direction brief (crop, grade, treatment, composition), and avoid fake proof or generic team/handshake/glossy-3D clichés. Never use AI images as fake evidence.
+- **"I want everything custom / no stock / no libraries."** Custom work is for what carries the signature idea. For supporting imagery, textures, 3D props, icons or code, audition reputable licensed sources first and transform what you find. "Not invented here" is an expensive vanity; a well-art-directed licensed asset usually beats a weak bespoke placeholder. Record every sourced asset in `design-notes/assets.md`.
+- **"Use this random image/model/file from the internet."** Check provenance and licence before downloading or shipping; record source, creator, licence, attribution and modifications; never assume "found online" means free to use, and never scrape sites that prohibit it (check the terms).
 - **User gives no brand direction.** Make a defensible three-direction proposal in `02-directions.md`, choose using the brief and explain the trade-off; don't block on questions unless the choice is irreversible, legal, or contradicts explicit requirements.
 - **Existing codebase has strong design.** Follow its tokens/components/patterns and this manual's quality gates; don't restyle it into the manual's own look.
 

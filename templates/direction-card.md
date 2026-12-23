@@ -14,7 +14,7 @@ Complete one card per direction. Three cards minimum on new work. Each pair of c
 1. **Composition & density:** (archetype, grid, focal structure, section rhythm, expected scroll silhouette)
 2. **Typography:** (display/text/utility faces or categories, scale ratio, key moves, refusal)
 3. **Colour:** (field, ink, accent, proportion, temperature, functional palette, signature pairing)
-4. **Material / imagery:** (photo brief / illustration grammar / diagram / type-only / texture; signature visual device)
+4. **Material / imagery:** (photo brief / illustration grammar / diagram / type-only / texture; signature visual device; **sourcing plan — which real licensed assets (photos, 3D, HDRI, textures, icons, fonts, code) we will source and how we will transform them vs. what is bespoke**)
 5. **Motion & behaviour:** (motion sentence; key signature interaction; what never moves)
 6. **Voice:** (rewrite H1, CTA, and one microcopy line in this direction, keeping facts identical)
 7. **Density & pace:** (spacious ↔ dense, fast ↔ cinematic, where the quiet/loud moments are)

@@ -7,7 +7,8 @@ Use for dashboards, tools, SaaS apps, mobile apps, internal systems, or any mult
 1. **Users & top tasks:** who, in what context/device, trying to complete which 3–7 jobs; what are their existing mental models/workarounds?
 2. **Current state audit:** existing screens/components, analytics drop-offs, support tickets, error logs, user language. Inventory real data shapes/extremes (empty, partial, huge, missing, stale, permissions).
 3. **Constraints:** platform(s), framework/component library, auth roles, integrations, offline, performance budgets, accessibility level, i18n, legal/compliance.
-4. **Metrics:** define primary task success (HEART/Goals-Signals-Metrics), guardrails (error rate, support contacts, cancellations), instrumentation. Assumptions explicitly labelled.
+4. **Asset audit:** what real icons, illustrations, empty-state art, 3D/product renders, avatars, textures, fonts, data or code already exist under project ownership or usable licences? Prefer open-source primitives/icon families and art-directed licensed material over weak from-scratch placeholders; keep bespoke work for signature moments. Log sourced items in `design-notes/assets.md` (`playbooks/source-and-remix-assets.md`).
+5. **Metrics:** define primary task success (HEART/Goals-Signals-Metrics), guardrails (error rate, support contacts, cancellations), instrumentation. Assumptions explicitly labelled.
 
 ## 2. Information architecture & flows
 
@@ -26,6 +27,7 @@ Product UI still needs a point of view, but utility comes first:
 - **Typography:** 14–16px base for dense UI, 16–18px for comfortable consumer UI; tabular numerals for data; clear label/data hierarchy; one or two families max. Use size + weight + colour sparingly to create hierarchy; content is the hero.
 - **Layout:** consistent page shell (nav, header/page title, content area, actions); content-driven grid; appropriate density (compact for expert tools, comfortable for consumer); responsive patterns defined for each breakpoint/container.
 - **Data visualisation:** design chart tokens/semantics consistently; every chart has insight title, period, units, source; no colour-only encoding; accessible tabular alternative.
+- **Sourced & bespoke assets:** use reputable icon libraries as a base (customise key icons/stroke to the brand), source or commission illustrations/3D/textures under clear licences, and log source/licence/credit. Never hotlink, dump raw downloads, ship untouched library defaults, or mix icon families. If using 3D/product renders, apply the 3D budget, lazy-load, poster/fallback and reduced-motion rules (`design/10-web-craft.md` §5).
 
 ## 4. Component & state design
 
@@ -74,5 +76,6 @@ Prioritise components by frequency × risk; avoid a 100-component library before
 - [ ] Keyboard, screen reader, focus, contrast, targets, reduced motion, zoom/reflow, text spacing verified (WCAG 2.2 AA).
 - [ ] Performance budgets met (INP especially for interactive apps); no layout shift during data loading.
 - [ ] Real data extremes tested; localization/RTL/CJK/currency/date formats handled.
+- [ ] Sourced assets (icons, illustration, 3D, fonts, code) licensed, logged, transformed to the brand, credited; 3D budgets/fallbacks/reduced-motion verified.
 - [ ] Usability testing (or clearly labelled proxy tests) done; P0/P1 issues fixed and re-tested.
 - [ ] Analytics/success metrics instrumented; docs/handoff/decision log complete.

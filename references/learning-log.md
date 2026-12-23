@@ -100,6 +100,14 @@ This is the honest record of the study behind *Atelier*: what was examined, what
 
 **Changed to:** Done = brief met, no P0/P1, WCAG 2.2 AA checks pass, performance targets met, system coherence across key pages/states, decisions documented, remaining issues logged. Build critique into the workflow, not as an optional final step.
 
+### Assumption 12: "To be original, an AI must create every asset from scratch." *(added 23 Dec 2026)*
+
+**Before:** Originality meant inventing every image, illustration, 3D model, texture, icon and component myself; sourcing existing work felt like cheating or a failure of imagination.
+
+**What the reading showed:** Austin Kleon's *Steal Like an Artist* argues the opposite: **nothing is original — all creative work builds on what came before**. Kleon opens with T. S. Eliot's line that mature poets steal while bad poets deface what they take, and distinguishes **good theft** (honour, study, steal from many, credit, transform, remix, mash up) from **bad theft** (degrade, skim, steal from one, plagiarise, imitate, rip off). "You are a mashup of what you let into your life." Human designers rely on licensed photography, 3D models, textures, icon libraries, typefaces, open-source code, and references — then add value through selection, art direction, combination and a new idea. The source checks confirmed a huge legitimate commons (Pexels, Pixabay, Unsplash, Openverse, Wikimedia Commons, Art Institute of Chicago Open Access, Poly Haven, ambientCG, Kenney, Poly Pizza, Sketchfab, unDraw, NASA) — each with real obligations: licences, attribution, editorial-only limits, releases, no-AI-training/no-scraping terms.
+
+**Changed to:** **Audit → source → verify licence → log → transform → integrate → credit.** Source commodity material and make it yours through art direction; reserve bespoke creation for the signature idea (or when no suitable licensed asset exists). "Not invented here" is not originality. Every sourced asset gets a row in the asset ledger and a credit where required; unknown provenance does not ship. Bad theft remains prohibited: no cloning one source's layout/assets/mark/copy, no passing others' work off as your own. Practical guide: `playbooks/source-and-remix-assets.md`; principle in `AGENTS.md` #6 and `design/08-art-direction.md` §7.
+
 ## 3. What remains uncertain or incomplete
 
 - **Research evidence is borrowed, not generated here.** Real projects must test with their own users, including disabled users; this manual's checklists are scaffolds, not a substitute for empirical work.
@@ -107,6 +115,7 @@ This is the honest record of the study behind *Atelier*: what was examined, what
 - **Guideline details date quickly.** Apple HIG (Liquid Glass/materials), Material motion physics, WCAG 3/APCA status, browser support for View Transitions/container queries/`text-wrap`, and DTCG adoption will change. Verify current docs before implementation.
 - **Non-Latin/RTL/CJK typography is underdeveloped.** The manual flags it repeatedly but needs script-specific guidance and native review; do not treat the Latin-centred advice as universal.
 - **Paid libraries were not inspected.** Deeper notes on Details Pro, Osmo Vault, Annnimate components, and MaxiBestOf boards could enrich future versions if access exists (without copying proprietary material).
+- **Asset licences need item-by-item verification and legal judgement.** The sourcing directory records terms at 23 Dec 2026, but licences and catalogues change, and people/property/trademark rights sit outside copyright licences. This manual's notes are research, not legal advice; high-risk uses need counsel.
 - **Taste is not solved.** This repository improves the probability of thoughtful, specific, well-crafted work. It cannot guarantee originality or substitute for a designer's continued practice and external critique.
 
 ## 4. How this log should be updated

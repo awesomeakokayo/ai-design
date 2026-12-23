@@ -14,9 +14,10 @@ Copy these into your project's `design-notes/` folder (or use them as working do
 | [`critique-scorecard.md`](critique-scorecard.md) | Structured critique, rubric scores, issue severity, evidence. | Review/self-critique |
 | [`accessibility-audit.md`](accessibility-audit.md) | Manual WCAG 2.2 AA checklist and test log. | Before shipping |
 | [`retrospective.md`](retrospective.md) | Turn outcomes and mistakes into transferable judgment and manual updates. | After shipping / major iteration |
+| [`asset-ledger.md`](asset-ledger.md) | Record sourced images, 3D, textures, icons, fonts, code and audio: licence, provenance, credit, modifications, restrictions. | Whenever using third-party assets |
 
 ## Minimum viable set for a landing page
 
-`creative-brief.md` → `content-model.md` (core copy) → `direction-card.md` × 3 → `decision-log.md` (chosen direction) → `critique-scorecard.md` × 2 → `accessibility-audit.md` (summary) → `retrospective.md`.
+`creative-brief.md` → `content-model.md` (core copy) → `asset-ledger.md` (if sourcing) → `direction-card.md` × 3 → `decision-log.md` (chosen direction) → `critique-scorecard.md` × 2 → `accessibility-audit.md` (summary) → `retrospective.md`.
 
 For small bug fixes, none of this is required; fix the issue, verify, and add a line to the changelog/decision log if it changes a rule.

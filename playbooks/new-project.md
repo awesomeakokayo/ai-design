@@ -21,14 +21,15 @@ Use for a new website, product surface, or brand+site engagement. Scale the cere
 3. **Content:** inventory real copy/assets; list required content by surface; note what is missing/must be authored/verified. Write the core copy (proposition, H1, deck, CTAs, proof, key sections, labels).
 4. **Technical reconnaissance:** framework, routing, styling system, component library, fonts/images, performance baseline, browser support, CMS, analytics/consent, auth/payment integrations.
 5. **User model:** jobs, top tasks, anxieties, entry points, mental model. If possible, talk to 3–5 real people; otherwise label assumptions.
+6. **Asset audit:** inventory existing client/project assets (photos, product renders, 3D/CAD, icons, fonts, brand illustrations, code); identify what can be sourced under usable licences (CC0, stock, open-source, museum open access) and what must be bespoke for the signature idea. Record provisional sources/licences in `design-notes/assets.md` (`templates/asset-ledger.md`); read `playbooks/source-and-remix-assets.md`.
 
-**Deliverables:** `design-notes/01-research.md` (source ledger, audit matrix, jobs/tasks, content model, assumptions, success metrics).
+**Deliverables:** `design-notes/01-research.md` (source ledger, audit matrix, jobs/tasks, content model, assumptions, success metrics) and `design-notes/assets.md` (asset audit + ledger).
 **Gate:** Content and key flows are understood; riskiest assumptions are explicit.
 
 ## Phase 2 — Diverge
 
 1. Define **3 strategic postures** (Trusted / Translated / Unexpected or equivalent).
-2. Fill a [`direction-card.md`](../templates/direction-card.md) for each: composition, type, colour, material/imagery, motion, voice, signature idea, risk, "not copying."
+2. Fill a [`direction-card.md`](../templates/direction-card.md) for each: composition, type, colour, material/imagery (what is sourced/licensed vs. bespoke), motion, voice, signature idea, risk, "not copying / good theft plan."
 3. Make a fast visual/verbal sketch or style frame for each using **real content at desktop and mobile widths**.
 4. Score against the working rubric (Chapter 12); compare shapes, not just totals.
 5. Choose a lead direction; record rejected alternatives and why. Do not average into mush unless the hybrid is re-evaluated as its own direction.
@@ -40,7 +41,7 @@ Use for a new website, product surface, or brand+site engagement. Scale the cere
 1. Translate the direction into tokens: palette roles (light/dark), type scale/roles, spacing, radii, borders/elevation, motion durations/easings, focus/state colours. Use DTCG/JSON or code as source of truth.
 2. Define **components & states** needed for scope; start with layout primitives, type/buttons/links, forms, feedback, navigation, content containers, templates.
 3. Design key **flows and screens** as vertical slices (not just homepage comps): landing → conversion, core product task, forms/errors, empty/loading states, permissions, 404, confirmation.
-4. Create **art direction assets**: bespoke diagrams/illustration/type treatment, image brief/crops, icon system, OG/social cards, favicons; if no photo budget, make typography/diagram/illustration carry the identity.
+4. Create **art direction assets**: source real material under usable licences (photos, 3D, textures, icons, illustrations, fonts, code), log each in the asset ledger, then transform and integrate it (crop, grade, re-light, re-texture, composite, overlay) alongside bespoke signature work — diagrams, illustration, type treatment, OG/social cards, favicons. If no photo budget, source CC0/open-access material and/or make typography/diagram/illustration carry the identity. No raw downloads or hotlinks; credit in `CREDITS.md`.
 5. Write **content** for every priority surface; error/empty/loading/confirmation microcopy; metadata. Use `[verify: …]` for claims rather than inventing facts.
 6. Document components (anatomy, states, content, a11y contract) and tokens in the project's `design-notes/`.
 

@@ -28,7 +28,7 @@ Use for a new brand, a rebrand, a sub-brand/product identity, or a brand system 
 Create three territories tied to strategic options, not three aesthetics you like:
 
 - **Positioning/idea:** the strategic argument each territory makes.
-- **Visual world:** composition logic, type voice, colour story, shape/graphic language, imagery/illustration, motion (if relevant).
+- **Visual world:** composition logic, type voice, colour story, shape/graphic language, imagery/illustration, motion (if relevant) — including a **source/transform plan** for supporting photos, 3D, textures, icon bases, type and code vs. what must be bespoke.
 - **Applications:** logo/wordmark route, hero site/landing screen, product/UI example, social/post, email, packaging or print where relevant. Show real applications early; logo-on-white alone is not enough.
 - **Presentation:** a concise story for each direction (what it means, why it fits, what it refuses to be).
 
@@ -37,6 +37,7 @@ Explore widely before narrowing:
 - Type auditions with real names/copy at sizes 16px–120px; custom lettering/kerning where needed.
 - Colour tests in real compositions, not just swatches; build OKLCH ramps and check contrast.
 - Graphic language experiments: shape grammar derived from the brand idea, patterns, icon style, image treatments.
+- Asset sourcing tests: audition licensed photos, 3D models/HDRIs, textures, open-access art or open-source icon bases under clear licences; transform them into the brand world and record licence/credit in the asset ledger. **Identity marks and wordmarks remain bespoke** (never clip-art or a stock logo); supporting material can be sourced and art-directed. See `playbooks/source-and-remix-assets.md`.
 - Motion tests (if digital): 2–3 signature transitions/interactions; test reduced motion.
 
 ## 4. Evaluate & choose
@@ -78,5 +79,6 @@ Write usable documentation (Chapter 07 §5): strategy one-pager, logo rules/file
 - [ ] Graphic/illustration/icon/photo system with grammar, anchor assets, do/don't.
 - [ ] Motion/voice systems documented; accessibility rules embedded.
 - [ ] Real applications built across key touchpoints; not just logo mockups.
+- [ ] Sourced supporting assets (photos, 3D, textures, open-access art, icon bases, code) licensed, logged, transformed into the system and credited; identity marks/wordmarks genuinely bespoke.
 - [ ] Guidelines/assets/templates usable by a newcomer; governance owner defined.
 - [ ] Rollout/migration plan for rebrands; measurement plan.

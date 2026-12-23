@@ -15,11 +15,12 @@ A landing page has one job: help a specific audience understand a specific promi
   6. **Objection handling:** price, effort, trust, switching cost, comparison, FAQ (only real questions).
   7. **Final CTA / footer:** repeat the action and reduce last-minute risk; contact/legal links.
 - **Real content first:** write every headline/CTA/section/microcopy line from facts. Mark unknown facts `[verify]`; never invent stats/testimonials/logos.
+- **Asset audit before invention:** list what real photos, 3D models, textures, icons, illustrations, fonts or code already exist (project/client + licensed sources such as Pexels, Pixabay, Unsplash, Poly Haven, ambientCG, Sketchfab, unDraw). Decide what is **sourced and transformed** vs. **bespoke for the signature idea**. Log every source, licence, credit and modification in `design-notes/assets.md` (see `playbooks/source-and-remix-assets.md`).
 - **Success metric:** e.g. qualified CTA starts, completed form, demo bookings; add analytics events + guardrails.
 
 ## 2. Three directions
 
-Fill three Direction Cards (Trusted / Translated / Unexpected) using the **same copy**. They must differ on ≥4/7 axes (composition, type, colour, material, density, motion, voice). Each needs a composition sketch/description and a signature idea. Score and commit. (See Chapter 11 and the Ridge "Ledger / Signal / Canopy" example.)
+Fill three Direction Cards (Trusted / Translated / Unexpected) using the **same copy**. They must differ on ≥4/7 axes (composition, type, colour, material, density, motion, voice). Each needs a composition sketch/description, a **material plan** (what real assets are sourced/transformed, what is bespoke), and a signature idea. Score and commit. (See Chapter 11, Chapter 08 §7, the Source & Remix playbook, and the Ridge "Ledger / Signal / Canopy" example.)
 
 Quick direction seeds for landing pages:
 
@@ -61,6 +62,7 @@ Not every page needs every section. **Delete ruthlessly**: if a section doesn't 
 - Motion: one signature idea; subtle scroll reveals only if designed; no fade-up wallpaper; reduced motion; content visible without JS.
 - Conversion path: test the full journey (form validation, error recovery, success message, email/SMS confirmation if relevant). Reduce fields to the minimum.
 - Trust/privacy: consent, analytics, pricing transparency, contact routes, data handling.
+- Sourced material: transform every third-party asset into the art direction (crop, grade, composite, re-light, overlay); verify licences per item; publish credits (`CREDITS.md`); optimise images/3D; no raw downloads, hotlinks or unknown-provenance files.
 - QA matrix from Chapter 10; plus 5-second test and first-click test on fresh eyes.
 
 ## 6. Landing page definition of done
@@ -68,6 +70,7 @@ Not every page needs every section. **Delete ruthlessly**: if a section doesn't 
 - [ ] One audience, one promise, one primary conversion; H1 passes 5-second test with fresh eyes.
 - [ ] Every claim is true/verifiable; copy uses specifics and brand voice; no buzzword clusters or lorem ipsum.
 - [ ] Three directions considered; chosen direction has a signature idea beyond styling; Default Audit clean.
+- [ ] Asset audit done; real licensed assets sourced where they beat bespoke placeholders, transformed and integrated; ledger + credits complete; signature idea genuinely bespoke.
 - [ ] Section order serves the argument; unnecessary sections cut; each section has a job.
 - [ ] Hero works at 1440, 1024, 768, 390, 320; real content; CTA visible; LCP/CLS optimised.
 - [ ] States: form errors/success, menu open/closed, loading/empty (if relevant), focus rings, hover/active.

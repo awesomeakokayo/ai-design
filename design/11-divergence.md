@@ -266,16 +266,35 @@ Examples from the sources (observed):
 - **Corridor:** blunt, human headline + warm paper/deep green + serif authority + advisor photography/illustration → "we'll take this burden off you."
 - **Details.so:** exact-detail library as product + quiet pill/tag UI + editorial serif statement → authority through curation, not decoration.
 
-## 8. Avoiding pastiche and plagiarism while using references
+## 8. Steal like an artist: borrow, remix, transform — never plagiarise
 
-Working from references is necessary; copying is not. Keep this protocol:
+"Good artists copy; great artists steal" is often misquoted as permission to take whatever you want. Austin Kleon's *Steal Like an Artist* gives the useful correction: **nothing is original; all creative work builds on what came before** — but there is a right and a wrong way to borrow. T. S. Eliot's line opens the book: *"Immature poets imitate; mature poets steal; bad poets deface what they take, and good poets make it into something better, or at least something different."*
 
-1. **Collect more than three references from different categories.** E.g. a technical manual, a botanical field guide, a film title sequence, a utility bill, a Swiss poster, a pattern book. If all your references are from the same startup gallery, your output will be a median of that gallery.
-2. **Analyse structure separately from surface.** For each reference write: *What problem does it solve? What is the relationship between type/colour/grid/image? What principle can I learn?* Do not lift the exact layout, distinctive illustration, proprietary typeface, copy, logo, or signature move.
-3. **Write a "not copying" line in each Direction Card.** Name the specific moves you are not taking. E.g. "Do not reproduce [site]'s split mockup hero or its custom blob characters."
-4. **Mix domains and transform.** Combine a principle from an editorial archive (e.g. marginal annotations), a principle from public information (plain-language hierarchy), and a principle from your product's material (meter trace). The combination is yours.
-5. **Check the logo-swap test.** If swapping the brand name makes the design equally plausible for a competitor, the work is not distinctive enough — or worse, it's derivative.
-6. **Respect rights and people.** No copying of trademarked marks, copyrighted illustrations/photos, living artists' styles, competitor trade dress, or real-person likenesses. Use inspiration ethically and credit where appropriate.
+| Good theft | Bad theft |
+| --- | --- |
+| Honours the source; studies it deeply. | Degrades or skims it. |
+| Steals from **many** sources. | Steals from **one** source. |
+| Credits the creator; adds something. | Plagiarises; imitates or rips off; passes it off as wholly original. |
+| Remixes, mashes up, **transforms**. | Clones layout/assets/mark/copy and swaps the logo. |
+
+This applies at two levels: **ideas** (references, principles, patterns) and **material** (photographs, 3D models, textures, icons, illustrations, typefaces, code, data). Both are legitimate to borrow; both require the same discipline.
+
+### Working from references and ideas
+
+1. **Collect more than three references from different categories.** A technical manual, a botanical field guide, a film title sequence, a utility bill, a Swiss poster, a pattern book. If all your references come from the same startup gallery, your output will be a median of that gallery.
+2. **Analyse structure separately from surface.** For each reference write: *What problem does it solve? What is the relationship between type/colour/grid/image? What principle can I learn?* Do not lift the exact layout, distinctive illustration, copy, logo, or signature move.
+3. **Write a "not copying" line in each Direction Card.** Name the moves you are not taking. E.g. "Do not reproduce [site]'s split mockup hero or its custom blob characters."
+4. **Mix domains and transform.** Combine a principle from an editorial archive (marginal annotations), public information (plain-language hierarchy), and your product's material (meter trace). The combination is yours.
+5. **Check the logo-swap test.** If swapping the brand name makes the design equally plausible for a competitor, it is not distinctive enough — or it is derivative.
+
+### Borrowing real assets
+
+6. **Audit before you invent.** Do not recreate from scratch what a real, better resource already solves. Check project/client assets first, then reputable sources for photography (Pexels, Pixabay, Unsplash, Openverse, Wikimedia Commons, open-access museums, NASA), 3D/HDRIs/textures (Poly Haven, ambientCG, Kenney, Poly Pizza, Sketchfab), illustrations/icons/fonts (unDraw, Lucide, Phosphor, Material Symbols, Google Fonts) and code (open-source libraries). Source commodity material; reserve bespoke creation for the signature idea — or when no suitable licensed asset exists. Full directory and workflow: [`playbooks/source-and-remix-assets.md`](../playbooks/source-and-remix-assets.md).
+7. **Verify licence, provenance and releases per item.** Commercial use, derivatives, attribution, ShareAlike, editorial-only, no-AI-training/no-scraping terms, identifiable people, property and trademarks. Never use a Google/Pinterest image with no author or licence. If you cannot establish the licence, do not ship it. Log every asset at download time in `design-notes/assets.md` (`templates/asset-ledger.md`).
+8. **Transform, integrate, credit.** A raw download is raw material, not a finished design. Crop, grade, re-light, re-texture, composite, annotate and set it inside your layout, palette, shape language and signature device. Publish required attribution in `CREDITS.md` and the site/deliverable; log provenance even where credit is optional (CC0, Pexels, Pixabay, Poly Haven). Never imply endorsement by a depicted person or brand.
+9. **Respect people and restrictions.** No plagiarism, trademark misuse, living artists' styles passed off as your own, competitor trade dress, or real-person likenesses in false/endorsing contexts. No using restricted assets for AI training or automated extraction; no scraping sites whose terms forbid it. When in doubt, choose a clearer licence, commission, or make it bespoke.
+
+> **The test.** After your theft, is there something new — a better use, a new context, a fresh combination, a clearer explanation, a more coherent world? If you only removed the watermark, it is not theft like an artist. It is just taking.
 
 ## 9. Better prompts and briefs for AI agents
 
@@ -285,7 +304,7 @@ Most generic AI design comes from generic instructions. "Make me a beautiful mod
 > Build a landing page for Ridge, a home energy app. Make it look modern and premium with nice animations.
 
 **Stronger prompt:**
-> Build a landing page for Ridge. Audience: renters and first-time homeowners facing their first high bill; they're anxious about money, not looking for a hobby. Promise: Ridge reads the existing meter and gives a plain-English plan that cuts usage without hardware or guilt. Proof: 18% median cut in 30 days across 2,300 homes; 3 min setup; $0 hardware. Read AGENTS.md and chapters 01, 02, 03, 05, 11, 12 and playbooks/landing-page.md. Before writing UI, write a creative brief and three genuinely different Direction Cards for the same real copy (differ on at least 4 of the 7 axes), each with a composition sketch description and a signature idea. Score them against the brief and pick one with a paragraph explaining the trade-off. Then implement only that direction as a tokenised, accessible, responsive page. Avoid the defaults in the Default Audit unless justified. Do not use stock/AI photos; build bespoke diagrams/illustration/type. Run self-critique with Playwright screenshots at 1440, 390 and 320, keyboard + contrast + reduced-motion checks, and record what you changed.
+> Build a landing page for Ridge. Audience: renters and first-time homeowners facing their first high bill; they're anxious about money, not looking for a hobby. Promise: Ridge reads the existing meter and gives a plain-English plan that cuts usage without hardware or guilt. Proof: 18% median cut in 30 days across 2,300 homes; 3 min setup; $0 hardware. Read AGENTS.md and chapters 01, 02, 03, 05, 08, 11, 12, playbooks/landing-page.md and playbooks/source-and-remix-assets.md. First run an asset audit: what real licensed imagery, 3D models, textures, icons or code can we source and art-direct, and what must be bespoke for the signature idea? Log every sourced asset with licence and provenance. Then write a creative brief and three genuinely different Direction Cards for the same real copy (differ on at least 4 of the 7 axes), each with a composition sketch, material plan and signature idea. Score them against the brief and pick one with a paragraph explaining the trade-off. Implement only that direction as a tokenised, accessible, responsive page. Avoid the defaults in the Default Audit unless justified. Use real, licensed assets transformed into the art direction — no generic stock clichés, fake proof or AI imagery passed off as evidence; make bespoke diagrams/illustration/type where they carry the signature idea. Run self-critique with Playwright screenshots at 1440, 390 and 320, keyboard + contrast + reduced-motion checks, and record what you changed.
 
 The agent instructions file `AGENTS.md` encodes this as the default operating procedure so users do not have to repeat it every time.
 
@@ -305,8 +324,10 @@ The agent instructions file `AGENTS.md` encodes this as the default operating pr
 - [ ] No direction is merely a re-skin of another; each has a distinct composition, type voice, colour stance, material, motion, and tone.
 - [ ] Chosen direction has a written signature idea that appears in at least three carriers and does work.
 - [ ] Default Audit run; every remaining "default" is chosen for a reason or removed.
-- [ ] References come from multiple domains; analysis is structural; no layout/asset/mark/copy copying; "not copying" stated.
-- [ ] Real content, real assets/diagrams/illustrations, real proof; no invented stats/testimonials; no generic stock/AI imagery as evidence.
+- [ ] References come from multiple domains; analysis is structural; no layout/mark/copy cloning; "not copying" stated.
+- [ ] Asset audit done before inventing: real photos, 3D, textures, icons, fonts or code sourced under usable licences where they beat a bespoke placeholder; bespoke work reserved for the signature idea.
+- [ ] Sourced assets are transformed and integrated into the art direction; licence/provenance/attribution recorded in the asset ledger and credits; no unknown-licence files shipped.
+- [ ] Real content, real assets, real proof; no invented stats/testimonials; no generic stock clichés or AI imagery passed off as evidence.
 - [ ] The direction holds for mobile, 320px, dark mode, reduced motion, empty/error states, email/social/OG cards, and long/localized content.
 - [ ] It is not merely "different": it is usable, accessible, coherent, performant, and on-brief.
 - [ ] Rejected alternatives and rationale are recorded so future changes don't accidentally regress to the mean.
@@ -322,4 +343,5 @@ The agent instructions file `AGENTS.md` encodes this as the default operating pr
 - NN/G, [Design Taste vs. Technical Skills in the Era of AI](https://www.nngroup.com/articles/taste-vs-technical-skills-ai) (2024); John Maeda, [The Design in Tech Report: taste matters](https://www.linkedin.com/pulse/design-tech-report-2026-from-ux-ax-john-maeda-3elrc).
 - Inspiration/evidence for multiple valid worlds: [Details.so/inspo](https://www.details.so/inspo) featured sites [Sphere](https://www.getsphere.com/), [Corridor](https://corridoradvisors.com/), [Motive](https://motiveone.com/), [Afternow](https://afternow.co/), observed 2026-12-22; [MaxiBestOf](https://maxibestof.one/), [Siteinspire](https://www.siteinspire.com/), [Awwwards](https://www.awwwards.com/), [Dribbble](https://dribbble.com/).
 - Details.so, [Inspo page FAQ](https://www.details.so/inspo): "Yes, as references, not templates… Great work is not copied from one source. It is assembled from many good decisions."
+- Austin Kleon, [*Steal Like an Artist*](https://austinkleon.com/steal/); [The Marginalian overview](https://www.themarginalian.org/2012/03/08/steal-like-an-artist-austin-kleon-book/); [Wikipedia summary](https://en.wikipedia.org/wiki/Steal_Like_an_Artist). Asset sourcing directory and workflow: [`playbooks/source-and-remix-assets.md`](../playbooks/source-and-remix-assets.md); source licences in [`references/source-ledger.md`](../references/source-ledger.md) §8.
 - Full sources: [`references/source-ledger.md`](../references/source-ledger.md).
